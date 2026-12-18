@@ -4,7 +4,7 @@ tags:
   - Controls
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Audit and Accountability (AU)
 
@@ -48,6 +48,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Identify the types of events that the system is capable of logging in support of the audit function: [Assignment: organization-defined event types];
     - **b.** Coordinate the event logging function with other organizational entities requiring audit-related information to guide and inform the selection criteria for events to be logged;
@@ -69,6 +73,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -95,6 +103,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -131,6 +143,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Allocate audit log storage capacity to accommodate [Assignment: organization-defined audit log retention requirements].
 
@@ -165,6 +181,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Alert [Assignment: organization-defined personnel or roles] within [Assignment: organization-defined time period] in the event of an audit logging process failure; and
     - **b.** Take the following additional actions: [Assignment: organization-defined additional actions].
@@ -185,6 +205,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Provide a warning to [Assignment: organization-defined personnel, roles, and/or locations] within [Assignment: organization-defined time period] when allocated audit log storage volume reaches [Assignment: organization-defined percentage] of repository maximum audit log storage capacity.
 
@@ -202,6 +226,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -268,6 +296,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Review and analyze system audit records [Assignment: organization-defined frequency] for indications of [Assignment: organization-defined inappropriate or unusual activity] and the potential impact of the inappropriate or unusual activity;
     - **b.** Report findings to [Assignment: organization-defined personnel or roles]; and
@@ -292,6 +324,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Integrate audit record review, analysis, and reporting processes using [Assignment: organization-defined automated mechanisms].
 
@@ -309,6 +345,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -330,6 +370,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Provide and implement the capability to centrally review and analyze audit records from multiple components within the system.
 
@@ -347,6 +391,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -371,6 +419,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Correlate information from audit records with information obtained from monitoring physical access to further enhance the ability to identify suspicious, inappropriate, unusual, or malevolent activity.
 
@@ -388,6 +440,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -478,6 +534,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -637,6 +697,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Provide irrefutable evidence that an individual (or process acting on behalf of an individual) has performed [Assignment: organization-defined actions].
 
@@ -724,6 +788,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Retain audit records for [Assignment: organization-defined time period] to provide support for after-the-fact investigations of incidents and to meet regulatory and organizational information retention requirements.
 
@@ -758,6 +826,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Provide audit record generation capability for the event types the system is capable of auditing as defined in AU-2a on [Assignment: organization-defined system components];
     - **b.** Allow [Assignment: organization-defined personnel or roles] to select the event types that are to be logged by specific components of the system; and
@@ -782,6 +854,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -816,6 +892,10 @@ This page contains all **56** controls and control enhancements in the Audit and
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""

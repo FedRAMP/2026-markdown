@@ -7,7 +7,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Incident Evaluation and Communication
 
@@ -76,7 +76,7 @@ These rules apply to FedRAMP.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">FedRAMP</span></span></span>
 </div>
 
@@ -114,7 +114,7 @@ These rules apply to providers with FedRAMP Certifications of any type.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -140,8 +140,13 @@ These rules apply to providers with FedRAMP Certifications of any type.
 
 
 !!! quote ""
-    Providers [MUST](../definitions/#must){ data-preview } promptly evaluate incidents to determine if they affect confidentiality or integrity of federal customer data or are likely to affect confidentiality or integrity of federal customer data; such incidents are FedRAMP Reportable Incidents and must be reported following the FedRAMP Incident Evaluation and Communication rules.
+    Providers [MUST](../definitions/#must){ data-preview } promptly evaluate incidents to determine if they affect confidentiality or integrity of federal customer data or are likely to affect confidentiality or integrity of federal customer data; such incidents are FedRAMP Reportable Incidents and [MUST](../definitions/#must){ data-preview } be reported following the FedRAMP Incident Evaluation and Communication rules.
 
+
+
+    **Artifacts:**
+
+    - An incident log showing an example of one or more incidents being evaluated including the reason for the determination. The log can be from real incidents, simulated incidents, or a combination of sources.
 
 
     **Related SP 800-53 Controls:** [AU-05 (02)](controls/audit-and-accountability.md#au-05-02){ data-preview }, [IR-04 (11)](controls/incident-response.md#ir-04-11){ data-preview }
@@ -185,14 +190,14 @@ These rules apply to providers with FedRAMP Certifications of any type.
 !!! warning "This FRR includes a notification requirement!"
     - Notify FedRAMP via email: [fedramp_security@fedramp.gov](mailto:fedramp_security@fedramp.gov).
     - Notify Agency Customers via the appropriate recipient-specific method: Follow agency-specific incident reporting procedures (varies by agency).
-    - Notify All Necessary Parties via an update: Provider's Trust Center or USDA Connect (trust center).
-
-!!! schema "Related JSON Schema: [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)"
+    - **(optional)** Notify All Necessary Parties via an update: Provider's Trust Center or USDA Connect (trust center).
 
 
 !!! quote ""
     === "Class A"
-        Providers with Class A Certifications [SHOULD](../definitions/#should){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [SHOULD](../definitions/#should){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
 
         1. Contact information for the federal incident response coordinator
         1. Provider's internally assigned tracking identifier
@@ -216,8 +221,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 1 business day |
         | PAIN-1 | 1 business day |
 
+        **Artifacts:**
+
+        - An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [AU-05 (02)](controls/audit-and-accountability.md#au-05-02){ data-preview }, [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class B"
-        Providers with Class B Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
 
         1. Contact information for the federal incident response coordinator.
         1. Provider's internally assigned tracking identifier
@@ -241,8 +254,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 1 business day |
         | PAIN-1 | 1 business day |
 
+        **Artifacts:**
+
+        - An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [AU-05 (02)](controls/audit-and-accountability.md#au-05-02){ data-preview }, [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class C"
-        Providers with Class C Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
 
         1. Contact information for the federal incident response coordinator.
         1. Provider's internally assigned tracking identifier
@@ -266,8 +287,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 24 hours |
         | PAIN-1 | 1 business day |
 
+        **Artifacts:**
+
+        - An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [AU-05 (02)](controls/audit-and-accountability.md#au-05-02){ data-preview }, [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class D"
-        Providers with Class D Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties after identifying FedRAMP Reportable Incidents by providing an Initial Incident Report with as much of the following information that is available at the time of reporting and/or the current relevant status for each item:
 
         1. Contact information for the federal incident response coordinator.
         1. Provider's internally assigned tracking identifier
@@ -291,9 +320,12 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 1 hour |
         | PAIN-1 | 1 hour |
 
+        **Artifacts:**
 
+        - An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
 
-    **Related SP 800-53 Controls:** [AU-05 (02)](controls/audit-and-accountability.md#au-05-02){ data-preview }, [IR-05](controls/incident-response.md#ir-05){ data-preview }
+        **Related SP 800-53 Controls:** [AU-05 (02)](controls/audit-and-accountability.md#au-05-02){ data-preview }, [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
 
     ---
     **Terms:** [All Affected Parties](../definitions/#all-affected-parties){ data-preview }, [FedRAMP Reportable Incident](../definitions/#fedramp-reportable-incident){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Initial Incident Report (IIR)](../definitions/#initial-incident-report-iir){ data-preview }, [Responsibly](../definitions/#responsibly){ data-preview }
@@ -319,14 +351,14 @@ These rules apply to providers with FedRAMP Certifications of any type.
 !!! warning "This FRR includes a notification requirement!"
     - Notify FedRAMP via email: [fedramp_security@fedramp.gov](mailto:fedramp_security@fedramp.gov).
     - Notify Agency Customers via the appropriate recipient-specific method: Follow agency-specific incident reporting procedures (varies by agency).
-    - Notify All Necessary Parties via an update: Provider's Trust Center or USDA Connect (trust center).
-
-!!! schema "Related JSON Schema: [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)"
+    - **(optional)** Notify All Necessary Parties via an update: Provider's Trust Center or USDA Connect (trust center).
 
 
 !!! quote ""
     === "Class A"
-        Providers with Class A Certifications [SHOULD](../definitions/#should){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [SHOULD](../definitions/#should){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
 
         1. Observed incident activity
         1. Indicators of compromise
@@ -347,8 +379,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 1 business day |
         | PAIN-1 | 1 business day |
 
+        **Artifacts:**
+
+        - An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class B"
-        Providers with Class B Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
 
         1. Observed incident activity
         1. Indicators of compromise
@@ -369,8 +409,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 1 business day |
         | PAIN-1 | 1 business day |
 
+        **Artifacts:**
+
+        - An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class C"
-        Providers with Class C Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
 
         1. Observed incident activity
         1. Indicators of compromise
@@ -391,8 +439,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 24 hours |
         | PAIN-1 | 1 business day |
 
+        **Artifacts:**
+
+        - An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class D"
-        Providers with Class D Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties of ongoing activity as new information becomes available during incident response for FedRAMP Reportable Incidents, including updates (or lack of updates) to all previously reported information and as much of the following additional information that is available and/or the current relevant status for each item:
 
         1. Observed incident activity
         1. Indicators of compromise
@@ -413,9 +469,12 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 6 hours |
         | PAIN-1 | 24 hours |
 
+        **Artifacts:**
 
+        - An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
 
-    **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
 
     ---
     **Terms:** [All Affected Parties](../definitions/#all-affected-parties){ data-preview }, [FedRAMP Reportable Incident](../definitions/#fedramp-reportable-incident){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Responsibly](../definitions/#responsibly){ data-preview }, [Vulnerability Response](../definitions/#vulnerability-response){ data-preview }
@@ -437,14 +496,14 @@ These rules apply to providers with FedRAMP Certifications of any type.
 !!! warning "This FRR includes a notification requirement!"
     - Notify FedRAMP via email: [fedramp_security@fedramp.gov](mailto:fedramp_security@fedramp.gov).
     - Notify Agency Customers via the appropriate recipient-specific method: Follow agency-specific incident reporting procedures (varies by agency).
-    - Notify All Necessary Parties via an update: Provider's Trust Center or USDA Connect (trust center).
-
-!!! schema "Related JSON Schema: [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)"
+    - **(optional)** Notify All Necessary Parties via an update: Provider's Trust Center or USDA Connect (trust center).
 
 
 !!! quote ""
     === "Class A"
-        Providers with Class A Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
 
 
         ---
@@ -458,9 +517,17 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-3 | 3 business days |
         | PAIN-2 | 3 business days |
         | PAIN-1 | 3 business days |
+
+        **Artifacts:**
+
+        - An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
 
     === "Class B"
-        Providers with Class B Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
 
 
         ---
@@ -475,8 +542,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 3 business days |
         | PAIN-1 | 3 business days |
 
+        **Artifacts:**
+
+        - An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class C"
-        Providers with Class C Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
 
 
         ---
@@ -491,8 +566,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 1 business day |
         | PAIN-1 | 1 business day |
 
+        **Artifacts:**
+
+        - An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
+
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
     === "Class D"
-        Providers with Class D Certifications [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
+        **Related JSON Schema:** [FedRAMP Incident Report (IEC-CSO-IIR / IEC-CSO-OIR / IEC-CSO-FIR)](https://fedramp.gov/schemas/fedramp-incident-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } responsibly notify all affected parties by providing a Final Incident Report once the incident has been resolved and recovery is complete, including final updates to all previously reported information.
 
 
         ---
@@ -507,9 +590,12 @@ These rules apply to providers with FedRAMP Certifications of any type.
         | PAIN-2 | 6 hours |
         | PAIN-1 | 24 hours |
 
+        **Artifacts:**
 
+        - An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources.
 
-    **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+        **Related SP 800-53 Controls:** [IR-05](controls/incident-response.md#ir-05){ data-preview }
+
 
     ---
     **Terms:** [All Affected Parties](../definitions/#all-affected-parties){ data-preview }, [Final Incident Report (FIR)](../definitions/#final-incident-report-fir){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Responsibly](../definitions/#responsibly){ data-preview }
@@ -542,6 +628,11 @@ These rules apply to providers with FedRAMP Certifications of any type.
 
     _**Note:** All incidents must be assigned a default PAIN-5 as required by [IEC-CSO-DPR (Default PAIN Rating)](#default-pain-rating){ data-preview } if this step is not completed._
 
+
+    **Artifacts:**
+
+    - An incident log showing an example of one or more incidents being evaluated including the reason for the determination. The log can be from real incidents, simulated incidents, or a combination of sources.
+
     ---
     **Terms:** [Debilitating Customer Effect](../definitions/#debilitating-customer-effect){ data-preview }, [Disruptive Customer Effect](../definitions/#disruptive-customer-effect){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Likely](../definitions/#likely){ data-preview }, [Minimal Customer Effect](../definitions/#minimal-customer-effect){ data-preview }, [Narrow Customer Effect](../definitions/#narrow-customer-effect){ data-preview }, [Potential Agency Impact](../definitions/#potential-agency-impact){ data-preview }, [Promptly](../definitions/#promptly){ data-preview }
 ### Automated Incident Reporting
@@ -563,6 +654,8 @@ These rules apply to providers with FedRAMP Certifications of any type.
     ---
 
     !!! danger "Modern cloud services should not be reporting incidents by hand-crafting emails!"
+
+    **This rule does not apply for Class A.**
 
     ---
     **Terms:** [All Affected Parties](../definitions/#all-affected-parties){ data-preview }, [FedRAMP Reportable Incident](../definitions/#fedramp-reportable-incident){ data-preview }, [Incident](../definitions/#incident){ data-preview }

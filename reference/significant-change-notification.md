@@ -7,7 +7,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Significant Change Notification
 
@@ -70,7 +70,7 @@ These rules apply to FedRAMP.
 
     ---
 
-    _**Note:** The circumstances and conditions of such a Corrective Action Plan will vary and be documented in the Correcive Action Plan._
+    _**Note:** The circumstances and conditions of such a Corrective Action Plan will vary and be documented in the Corrective Action Plan._
 
     ---
     **Terms:** [Significant Change](../definitions/#significant-change){ data-preview }
@@ -108,11 +108,16 @@ These rules apply to providers with FedRAMP Certifications of any type.
     Providers [MUST](../definitions/#must){ data-preview } evaluate all potential significant changes to determine the type of significant change and follow the appropriate Significant Change Notification rules.
 
     1. Is it a significant change? --> Continue evaluation and follow the Significant Change Notification rules.
-    1. If it is, is it an FedRAMP Certification class change?  --> This requires a new assessment and cannot be done under the Significant Change Notification rules.
+    1. If it is, is it a FedRAMP Certification class change?  --> This requires a new assessment and cannot be done under the Significant Change Notification rules.
     1. If it is not, is it a routine recurring change? --> Follow the Routine Recurring Change rules (SCN-RTR Routine Recurring Changes).
     1. If it is not, is it a transformative change? --> Follow the Transformative Change rules (SCN-TRF Transformative Changes).
     1. If it is not, then it is an adaptive change --> Follow the Adaptive Change rules (SCN-ADP Adaptive Changes).
 
+
+
+    **Artifacts:**
+
+    - Evidence of significant change evaluation including a description fo the change, the determined type, and an explanation for the decision. At least one example must be provided for each type of change. Real examples are preferred but the provider may use fictitious examples as long as the example provides evidence of the decision making process.
 
 
     **Related SP 800-53 Controls:** [CM-04](controls/configuration-management.md#cm-04){ data-preview }
@@ -139,6 +144,11 @@ These rules apply to providers with FedRAMP Certifications of any type.
     ---
 
     _**Note:** These audit records must be available to FedRAMP on request; these records do not need to be included in the FedRAMP Certification Package by default and do not need to be emailed to FedRAMP continuously._
+
+
+    **Artifacts:**
+
+    - Explanation of how FedRAMP can obtain this information.
 
     ---
     **Terms:** [Certification Package](../definitions/#certification-package){ data-preview }, [Significant Change](../definitions/#significant-change){ data-preview }
@@ -176,6 +186,11 @@ These rules apply to providers with FedRAMP Certifications of any type.
 
     _**Note:** Structure of the information may vary depending on how the provider tracks this internally._
 
+
+    **Artifacts:**
+
+    - A recent Significant Change Notification or sample Significant Change Notification
+
     ---
     **Terms:** [Significant Change](../definitions/#significant-change){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }
 ### Historical Notifications
@@ -194,6 +209,11 @@ These rules apply to providers with FedRAMP Certifications of any type.
 !!! quote ""
     Providers [MUST](../definitions/#must){ data-preview } keep 12 months of historical Significant Change Notifications available with their FedRAMP Certification Data.
 
+
+
+    **Artifacts:**
+
+    - Explanation of how FedRAMP can obtain this information.
 
     ---
     **Terms:** [Certification Data](../definitions/#certification-data){ data-preview }, [Significant Change](../definitions/#significant-change){ data-preview }
@@ -215,6 +235,12 @@ These rules apply to providers with FedRAMP Certifications of any type.
 !!! quote ""
     Providers [MUST](../definitions/#must){ data-preview } make ALL Significant Change Notifications and related audit records available in human-readable and JSON formats.
 
+
+
+    **Artifacts:**
+
+    - URL or explanation of how to request these materials.
+    - Explanation of how the provider decides whether or not to share these materials or other related policies.
 
     ---
     **Terms:** [Significant Change](../definitions/#significant-change){ data-preview }
@@ -264,6 +290,11 @@ These rules apply to providers with FedRAMP Certifications of any type.
 
     - _The sharing mechanism should be designed based on the needs of the provider and their customers and may vary between providers._
     - _The default sharing mechanism for most providers during the SCN beta was to send an email to agency customers and upload a copy of the notification to the provider's secure sharing location._
+
+    **Artifacts:**
+
+    - Current list of available notification mechanisms
+
     ---
     **Terms:** [Certification Package](../definitions/#certification-package){ data-preview }
 ### Emergency Changes
@@ -336,6 +367,11 @@ These rules apply to all adaptive significant changes.
 
     - _Activities that match the adaptive significant change type are a frequent and normal part of iteratively improving a service by deploying new functionality or modifying existing functionality in a way that is typically transparent to customers and does not introduce significant new security risks._
     - _In general, most changes that do not happen regularly will be adaptive changes. This change type deliberately covers a wide range of activities in a way that requires assessment and consideration._
+
+    **Artifacts:**
+
+    - At least the most recent SCN notification including the date it was sent and the date the change was applied. Additional examples may be provided. If no SCN notifications have been sent then this artifact is not required.
+
 
     ??? tip "Tips on adaptive changes"
 
@@ -494,6 +530,11 @@ These rules apply to all transformative significant changes.
     **Timeframe:** 30 business days
 
 
+
+    **Artifacts:**
+
+    - At least the most recent initial SCN notification for a transformative change including the date it was sent and the date the change was applied. Additional examples may be provided. If no transformative SCN notifications have been sent then this artifact is not required.
+
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Likely](../definitions/#likely){ data-preview }, [Transformative Change](../definitions/#transformative-change){ data-preview }
 ### Notification of Final Plans
@@ -517,6 +558,11 @@ These rules apply to all transformative significant changes.
     **Timeframe:** 10 business days
 
 
+
+    **Artifacts:**
+
+    - At least the most recent final SCN notification for a transformative change including the date it was sent and the date the change was applied. Additional examples may be provided. If no transformative SCN notifications have been sent then this artifact is not required.
+
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Transformative Change](../definitions/#transformative-change){ data-preview }
 ### Notification After Finishing
@@ -539,6 +585,11 @@ These rules apply to all transformative significant changes.
 
     **Timeframe:** 5 business days
 
+
+
+    **Artifacts:**
+
+    - At least the most recent post deployment SCN notification for a transformative change including the date it was sent and the date the change was applied. Additional examples may be provided. If no transformative SCN notifications have been sent then this artifact is not required.
 
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Transformative Change](../definitions/#transformative-change){ data-preview }
@@ -567,6 +618,11 @@ These rules apply to all transformative significant changes.
     1. Copy of the security assessment report (if applicable)
 
 
+
+    **Artifacts:**
+
+    - At least the most recent after verification SCN notification for a transformative change including the date it was sent and the date the change was applied. Additional examples may be provided. If no transformative SCN notifications have been sent then this artifact is not required.
+
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Transformative Change](../definitions/#transformative-change){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }
 ### Update Documentation
@@ -592,6 +648,11 @@ These rules apply to all transformative significant changes.
 
     _**Note:** This requirement is focused on service documentation like user guides, information listed in the marketplace, and other such materials; it does not require updating the system security plan or FedRAMP Certification Package._
 
+
+    **Artifacts:**
+
+    - Date of the most recent transformative change and the date of the corresponding documentation update. If no documentation updates were required as the result of this change, explain how this was determined.
+
     ---
     **Terms:** [Certification Package](../definitions/#certification-package){ data-preview }, [Transformative Change](../definitions/#transformative-change){ data-preview }
 ### Third-Party Review
@@ -614,6 +675,11 @@ These rules apply to all transformative significant changes.
     ---
 
     _**Note:** Activities that match the transformative significant change type are rare for a cloud service offering, adjusted for the size, scale, and complexity of the service. Small cloud service offerings may go years without transformative changes, while hyperscale providers may release multiple transformative changes per year._
+
+
+    **Artifacts:**
+
+    - Third Party assessment report OR explanation why a third party assessor was not engaged
 
 
     ??? tip "Tips on transformative changes"

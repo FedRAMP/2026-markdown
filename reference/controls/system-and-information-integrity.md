@@ -4,7 +4,7 @@ tags:
   - Controls
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # System and Information Integrity (SI)
 
@@ -177,6 +177,10 @@ This page contains all **102** controls and control enhancements in the System a
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Implement [Selection: one or more of: signature-based; non-signature-based] malicious code protection mechanisms at system entry and exit points to detect and eradicate malicious code;
     - **b.** Automatically update malicious code protection mechanisms as new releases are available in accordance with organizational configuration management policy and procedures;
@@ -296,6 +300,10 @@ This page contains all **102** controls and control enhancements in the System a
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Connect and configure individual intrusion detection tools into a system-wide intrusion detection system.
 
@@ -316,6 +324,10 @@ This page contains all **102** controls and control enhancements in the System a
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -431,6 +443,10 @@ This page contains all **102** controls and control enhancements in the System a
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Make provisions so that [Assignment: organization-defined encrypted communications traffic] is visible to [Assignment: organization-defined system monitoring tools and mechanisms].
 
@@ -539,6 +555,10 @@ This page contains all **102** controls and control enhancements in the System a
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Correlate information from monitoring tools and mechanisms employed throughout the system.
 
@@ -592,6 +612,10 @@ This page contains all **102** controls and control enhancements in the System a
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Implement [Assignment: organization-defined additional monitoring] of individuals who have been identified by [Assignment: organization-defined sources] as posing an increased level of risk.
 
@@ -609,6 +633,10 @@ This page contains all **102** controls and control enhancements in the System a
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -663,6 +691,10 @@ This page contains all **102** controls and control enhancements in the System a
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -758,6 +790,10 @@ This page contains all **102** controls and control enhancements in the System a
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Verify the correct operation of [Assignment: organization-defined security and privacy functions];
     - **b.** Perform the verification of the functions specified in SI-6a [Selection: one or more of: upon command by user with appropriate privilege];
@@ -810,6 +846,10 @@ This page contains all **102** controls and control enhancements in the System a
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Employ integrity verification tools to detect unauthorized changes to the following software, firmware, and information: [Assignment: organization-defined software, firmware, and information]; and
     - **b.** Take the following actions when unauthorized changes to the software, firmware, and information are detected: [Assignment: organization-defined actions].
@@ -828,6 +868,10 @@ This page contains all **102** controls and control enhancements in the System a
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -1102,6 +1146,10 @@ This page contains all **102** controls and control enhancements in the System a
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""

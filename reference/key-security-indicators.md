@@ -4,7 +4,7 @@ tags:
   - Key Security Indicators
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Key Security Indicators
 
@@ -12,12 +12,19 @@ tags:
 
 
 
-## Cybersecurity Education {#cybersecurity-education}
 
-### Reviewing All Training
+## Required Key Security Indicators
+
+### Cybersecurity Education { #cybersecurity-education }
+
+#### Reviewing All Training
 
 ??? abstract "KSI-CED-RAT"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -31,6 +38,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The effectiveness of relevant cybersecurity education and training is persistently reviewed, including at least general training for all employees, role-specific training for employees in high risk roles, training for development and engineering staff on secure software delivery, and training for staff involved with incident response or disaster recovery.
 
@@ -40,12 +51,16 @@ tags:
 
     ---
     **Terms:** [Incident](../definitions/#incident){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }, [Vulnerability Response](../definitions/#vulnerability-response){ data-preview }
-## Change Management {#change-management}
+### Change Management { #change-management }
 
-### Logging Changes
+#### Logging Changes
 
 ??? abstract "KSI-CMT-LMC"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -59,6 +74,12 @@ tags:
 
 
 
+**Class A:** MUST · 
+**Class B:** MUST · 
+**Class C:** MUST
+
+**Force:** MUST
+
 !!! quote ""
     Modifications to the cloud service offering are logged and monitored.
 
@@ -68,10 +89,14 @@ tags:
 
     ---
     **Terms:** [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }
-### Redeploying vs Modifying
+#### Redeploying vs Modifying
 
 ??? abstract "KSI-CMT-RMV"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -80,6 +105,10 @@ tags:
 
 
 
+
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
 
 !!! quote ""
     Changes to machine-based information resources are executed through the redeployment of version controlled resources rather than direct modification wherever reasonable.
@@ -90,10 +119,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }
-### Reviewing Change Procedures
+#### Reviewing Change Procedures
 
 ??? abstract "KSI-CMT-RVP"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -102,6 +135,10 @@ tags:
 
 
 
+
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
 
 !!! quote ""
     The effectiveness of documented change management procedures is persistently reviewed.
@@ -112,10 +149,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Validating Throughout Deployment
+#### Validating Throughout Deployment
 
 ??? abstract "KSI-CMT-VTD"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -129,6 +170,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Persistent testing and validation of changes throughout deployment is automated.
 
@@ -138,12 +183,16 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }, [Validation](../definitions/#validation){ data-preview }
-## Cloud Native Architecture {#cloud-native-architecture}
+### Cloud Native Architecture { #cloud-native-architecture }
 
-### Defining Functionality and Privileges
+#### Defining Functionality and Privileges
 
 ??? abstract "KSI-CNA-DFP"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -157,6 +206,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The functionality and privileges for infrastructure and services are strictly defined.
 
@@ -164,7 +217,7 @@ tags:
 
     **Related SP 800-53 Controls:** [CM-02](controls/configuration-management.md#cm-02){ data-preview }, [CM-08 (04)](controls/configuration-management.md#cm-08-04){ data-preview }, [CP-10 (04)](controls/contingency-planning.md#cp-10-04){ data-preview }, [IR-09 (04)](controls/incident-response.md#ir-09-04){ data-preview }, [SI-03](controls/system-and-information-integrity.md#si-03){ data-preview }
 
-### Enforcing Intended State
+#### Enforcing Intended State
 
 ??? abstract "KSI-CNA-EIS"
     **Changelog:**
@@ -181,12 +234,12 @@ tags:
 
 
 
-!!! quote ""
-    === "Class B"
-        **Optional:** Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational state.
+**Class A:** MAY · 
+**Class B:** MAY · 
+**Class C:** MUST
 
-    === "Class C"
-        Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational state.
+!!! quote ""
+    Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational state.
 
 
 
@@ -194,10 +247,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Implementing Best Practices
+#### Implementing Best Practices
 
 ??? abstract "KSI-CNA-IBP"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -210,6 +267,10 @@ tags:
 
 
 
+
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
 
 !!! quote ""
     The use and configuration of third-party machine-based information resources is persistently compared against the original provider's best practices and guidance.
@@ -220,10 +281,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Minimizing Attack Surface
+#### Minimizing Attack Surface
 
 ??? abstract "KSI-CNA-MAT"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -237,6 +302,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Machine-based information resources are persistently reviewed to ensure they have a minimal attack surface and that lateral movement is minimized if compromised.
 
@@ -246,10 +315,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Optimizing for Availability
+#### Optimizing for Availability
 
 ??? abstract "KSI-CNA-OFA"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -263,6 +336,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Machine-based information resources are persistently reviewed to ensure they are appropriately optimized for high availability and rapid recovery.
 
@@ -272,10 +349,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Restricting Network Traffic
+#### Restricting Network Traffic
 
 ??? abstract "KSI-CNA-RNT"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -289,6 +370,12 @@ tags:
 
 
 
+**Class A:** MUST · 
+**Class B:** MUST · 
+**Class C:** MUST
+
+**Force:** MUST
+
 !!! quote ""
     Machine-based information resources are persistently reviewed to ensure they are appropriately configured to limit inbound and outbound network traffic.
 
@@ -298,10 +385,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Reviewing Protections
+#### Reviewing Protections
 
 ??? abstract "KSI-CNA-RVP"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -315,6 +406,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The effectiveness of protection against denial of service attacks and other unwanted activity for machine-based information resources is persistently reviewed.
 
@@ -324,10 +419,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Using Logical Networking
+#### Using Logical Networking
 
 ??? abstract "KSI-CNA-ULN"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -341,6 +440,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Logical networking and related capabilities are used and persistently reviewed to enforce traffic flow controls.
 
@@ -350,12 +453,16 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-## Identity and Access Management {#identity-and-access-management}
+### Identity and Access Management { #identity-and-access-management }
 
-### Automating Account Management
+#### Automating Account Management
 
 ??? abstract "KSI-IAM-AAM"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -369,6 +476,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The lifecycle and privileges of all accounts, roles, and groups are securely managed using automation.
 
@@ -376,10 +487,14 @@ tags:
 
     **Related SP 800-53 Controls:** [AC-02 (13)](controls/access-control.md#ac-02-13){ data-preview }, [AC-02 (02)](controls/access-control.md#ac-02-02){ data-preview }, [AC-02 (03)](controls/access-control.md#ac-02-03){ data-preview }, [AC-06 (07)](controls/access-control.md#ac-06-07){ data-preview }, [IA-12](controls/identification-and-authentication.md#ia-12){ data-preview }, [IA-12 (02)](controls/identification-and-authentication.md#ia-12-02){ data-preview }, [IA-12 (03)](controls/identification-and-authentication.md#ia-12-03){ data-preview }, [IA-12 (05)](controls/identification-and-authentication.md#ia-12-05){ data-preview }, [IA-04 (04)](controls/identification-and-authentication.md#ia-04-04){ data-preview }, [IA-08 (04)](controls/identification-and-authentication.md#ia-08-04){ data-preview }
 
-### Adopting Passwordless Methods
+#### Adopting Passwordless Methods
 
 ??? abstract "KSI-IAM-APM"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -393,6 +508,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Secure passwordless methods are used for user authentication and authorization when feasible, otherwise strong passwords with phishing-resistant MFA is used.
 
@@ -400,10 +519,14 @@ tags:
 
     **Related SP 800-53 Controls:** [AC-02](controls/access-control.md#ac-02){ data-preview }, [AC-03](controls/access-control.md#ac-03){ data-preview }, [IA-02](controls/identification-and-authentication.md#ia-02){ data-preview }, [IA-02 (01)](controls/identification-and-authentication.md#ia-02-01){ data-preview }, [IA-02 (02)](controls/identification-and-authentication.md#ia-02-02){ data-preview }, [IA-02 (06)](controls/identification-and-authentication.md#ia-02-06){ data-preview }, [IA-02 (08)](controls/identification-and-authentication.md#ia-02-08){ data-preview }, [IA-05](controls/identification-and-authentication.md#ia-05){ data-preview }, [IA-05 (01)](controls/identification-and-authentication.md#ia-05-01){ data-preview }, [IA-05 (02)](controls/identification-and-authentication.md#ia-05-02){ data-preview }, [IA-05 (06)](controls/identification-and-authentication.md#ia-05-06){ data-preview }, [IA-05 (08)](controls/identification-and-authentication.md#ia-05-08){ data-preview }, [IA-06](controls/identification-and-authentication.md#ia-06){ data-preview }, [IA-08](controls/identification-and-authentication.md#ia-08){ data-preview }, [IA-08 (02)](controls/identification-and-authentication.md#ia-08-02){ data-preview }, [IA-08 (04)](controls/identification-and-authentication.md#ia-08-04){ data-preview }, [SC-23](controls/system-and-communications-protection.md#sc-23){ data-preview }
 
-### Ensuring Least Privilege
+#### Ensuring Least Privilege
 
 ??? abstract "KSI-IAM-ELP"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -417,6 +540,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Identity and access management measures are used and persistently reviewed to ensure each user or device can only access the resources they need.
 
@@ -426,10 +553,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Authorizing Just-in-Time
+#### Authorizing Just-in-Time
 
 ??? abstract "KSI-IAM-JIT"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -443,6 +574,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     A least-privileged, role and attribute-based, and just-in-time security authorization model is used and persistently reviewed for all user and non-user accounts and services.
 
@@ -452,10 +587,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Securing Non-User Authentication
+#### Securing Non-User Authentication
 
 ??? abstract "KSI-IAM-SNU"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -469,6 +608,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Appropriately secure authentication methods are used and persistently reviewed for non-user accounts and services.
 
@@ -478,10 +621,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Responding to Suspicious Activity
+#### Responding to Suspicious Activity
 
 ??? abstract "KSI-IAM-SUS"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -495,6 +642,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Accounts with privileged access are disabled or otherwise secured in response to suspicious activity.
 
@@ -504,12 +655,16 @@ tags:
 
     ---
     **Terms:** [Vulnerability Response](../definitions/#vulnerability-response){ data-preview }
-## Incident Response {#incident-response}
+### Incident Response { #incident-response }
 
-### Generating After Action Reports
+#### Generating After Action Reports
 
 ??? abstract "KSI-INR-AAR"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -523,6 +678,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Incident after action reports are generated and lessons learned are persistently incorporated.
 
@@ -532,10 +691,14 @@ tags:
 
     ---
     **Terms:** [Incident](../definitions/#incident){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Reviewing Incident Response Procedures
+#### Reviewing Incident Response Procedures
 
 ??? abstract "KSI-INR-RIR"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -549,6 +712,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The effectiveness of documented incident response procedures is persistently reviewed.
 
@@ -558,10 +725,14 @@ tags:
 
     ---
     **Terms:** [Incident](../definitions/#incident){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }, [Vulnerability Response](../definitions/#vulnerability-response){ data-preview }
-### Reviewing Past Incidents
+#### Reviewing Past Incidents
 
 ??? abstract "KSI-INR-RPI"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -575,6 +746,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Past incidents are persistently reviewed for patterns or vulnerabilities that were not previously apparent or identified.
 
@@ -584,9 +759,9 @@ tags:
 
     ---
     **Terms:** [Incident](../definitions/#incident){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }
-## Monitoring, Logging, and Auditing {#monitoring-logging-and-auditing}
+### Monitoring, Logging, and Auditing { #monitoring-logging-and-auditing }
 
-### Authorizing Log Access
+#### Authorizing Log Access
 
 ??? abstract "KSI-MLA-ALA"
     **Changelog:**
@@ -603,12 +778,12 @@ tags:
 
 
 
-!!! quote ""
-    === "Class B"
-        **Optional:** A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on organizationally defined data sensitivity.
+**Class A:** MAY · 
+**Class B:** MAY · 
+**Class C:** MUST
 
-    === "Class C"
-        A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on organizationally defined data sensitivity.
+!!! quote ""
+    A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on organizationally defined data sensitivity.
 
 
 
@@ -616,10 +791,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Evaluating Configurations
+#### Evaluating Configurations
 
 ??? abstract "KSI-MLA-EVC"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -633,6 +812,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MAY · 
+**Class C:** MUST
+
 !!! quote ""
     The configuration of machine-based information resources, especially infrastructure as code, is persistently evaluated and tested.
 
@@ -642,10 +825,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Logging Event Types
+#### Logging Event Types
 
 ??? abstract "KSI-MLA-LET"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -659,6 +846,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     A list of information resources and event types that will be logged, monitored, and audited is maintained and persistently reviewed to ensure these activities occur.
 
@@ -668,10 +859,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Operating SIEM Capability
+#### Operating SIEM Capability
 
 ??? abstract "KSI-MLA-OSM"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -685,6 +880,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     A Security Information and Event Management (SIEM) or similar system(s) is used and persistently reviewed for centralized, tamper-resistant logging of events, activities, and changes.
 
@@ -694,10 +893,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Reviewing Logs
+#### Reviewing Logs
 
 ??? abstract "KSI-MLA-RVL"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -711,6 +914,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Logs are persistently reviewed and audited.
 
@@ -720,12 +927,16 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-## Policy and Inventory {#policy-and-inventory}
+### Policy and Inventory { #policy-and-inventory }
 
-### Generating Inventories
+#### Generating Inventories
 
 ??? abstract "KSI-PIY-GIV"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -739,6 +950,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Authoritative sources are used to automatically generate real-time inventories of all information resources when needed.
 
@@ -748,10 +963,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }
-### Reviewing Executive Support
+#### Reviewing Executive Support
 
 ??? abstract "KSI-PIY-RES"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -761,16 +980,24 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Executive support for achieving the provider's security goals is persistently reviewed and demonstrated.
 
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Reviewing Investments in Security
+#### Reviewing Investments in Security
 
 ??? abstract "KSI-PIY-RIS"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -784,6 +1011,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The effectiveness of the provider's investments in achieving security goals is persistently reviewed.
 
@@ -793,10 +1024,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Reviewing Security in the SDLC
+#### Reviewing Security in the SDLC
 
 ??? abstract "KSI-PIY-RSD"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -810,6 +1045,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The effectiveness of building security and privacy considerations into the Software Development Lifecycle and aligning with CISA Secure By Design principles is persistently reviewed.
 
@@ -819,10 +1058,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Reviewing Vulnerability Disclosures
+#### Reviewing Vulnerability Disclosures
 
 ??? abstract "KSI-PIY-RVD"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -831,6 +1074,10 @@ tags:
 
 
 
+
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
 
 !!! quote ""
     The effectiveness of the provider's vulnerability disclosure program is persistently reviewed.
@@ -841,12 +1088,16 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }
-## Recovery Planning {#recovery-planning}
+### Recovery Planning { #recovery-planning }
 
-### Aligning Backups with Objectives
+#### Aligning Backups with Objectives
 
 ??? abstract "KSI-RPL-ABO"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -860,6 +1111,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The alignment of machine-based information resource backups with defined recovery objectives is persistently reviewed.
 
@@ -869,10 +1124,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Aligning Recovery Plan
+#### Aligning Recovery Plan
 
 ??? abstract "KSI-RPL-ARP"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -881,6 +1140,10 @@ tags:
 
 
 
+
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
 
 !!! quote ""
     The alignment of recovery plans with defined recovery objectives is persistently reviewed.
@@ -891,10 +1154,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Reviewing Recovery Objectives
+#### Reviewing Recovery Objectives
 
 ??? abstract "KSI-RPL-RRO"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -903,6 +1170,10 @@ tags:
 
 
 
+
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
 
 !!! quote ""
     The desired Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO) are defined and persistently reviewed for alignment with the provider's business needs and capabilities.
@@ -913,10 +1184,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Testing Recovery Capabilities
+#### Testing Recovery Capabilities
 
 ??? abstract "KSI-RPL-TRC"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -930,6 +1205,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The capability to recover from incidents and contingencies aligned with defined recovery objectives is persistently tested.
 
@@ -939,16 +1218,20 @@ tags:
 
     ---
     **Terms:** [Incident](../definitions/#incident){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-## Supply Chain Risk {#supply-chain-risk}
+### Supply Chain Risk { #supply-chain-risk }
 
-### Mitigating Supply Chain Risk
+#### Mitigating Supply Chain Risk
 
 ??? abstract "KSI-SCR-MIT"
     **Changelog:**
     { data-search-exclude }
 
 
-    - **2026-10-31:** Changed wording order without any material impact to align with KSI standard language. Was: Persistently identify, review, and mitigate potential supply chain risks.
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
+    { data-search-exclude }
+
+
+    - **2026-10-31:** Changed wording order without any material impact to align with KSI standard language. Was: Persistently identify, review, and mitigate potential supply chain risks. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/42))
     { data-search-exclude }
 
 
@@ -962,6 +1245,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Potential supply chain risks are persistently identified, reviewed, and mitigated.
 
@@ -971,10 +1258,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }
-### Monitoring Supply Chain Risk
+#### Monitoring Supply Chain Risk
 
 ??? abstract "KSI-SCR-MON"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -988,6 +1279,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Third party software information resources are automatically monitored for upstream vulnerabilities using mechanisms that may include contractual notification requirements or active monitoring services.
 
@@ -997,12 +1292,16 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }
-## Service Configuration {#service-configuration}
+### Service Configuration { #service-configuration }
 
-### Automating Configuration Management
+#### Automating Configuration Management
 
 ??? abstract "KSI-SVC-ACM"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -1016,6 +1315,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     The configuration of machine-based information resources is managed using automation and persistently reviewed for drift.
 
@@ -1025,10 +1328,14 @@ tags:
 
     ---
     **Terms:** [Drift](../definitions/#drift){ data-preview }, [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Automating Secret Management
+#### Automating Secret Management
 
 ??? abstract "KSI-SVC-ASM"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -1042,6 +1349,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Management, protection, and regular rotation of digital keys, certificates, and other secrets is automated and persistently reviewed.
 
@@ -1051,10 +1362,14 @@ tags:
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }, [Regularly](../definitions/#regularly){ data-preview }
-### Evaluating and Improving Security
+#### Evaluating and Improving Security
 
 ??? abstract "KSI-SVC-EIS"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -1068,6 +1383,10 @@ tags:
 
 
 
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
+
 !!! quote ""
     Information resources are persistently evaluated for opportunities to improve security and those improvements are persistently made.
 
@@ -1077,7 +1396,7 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Preventing Residual Risk
+#### Preventing Residual Risk
 
 ??? abstract "KSI-SVC-PRR"
     **Changelog:**
@@ -1094,12 +1413,12 @@ tags:
 
 
 
-!!! quote ""
-    === "Class B"
-        **Optional:** Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that would likely negatively affect the confidentiality, integrity, or availability of federal customer data.
+**Class A:** MAY · 
+**Class B:** MAY · 
+**Class C:** MUST
 
-    === "Class C"
-        Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that would likely negatively affect the confidentiality, integrity, or availability of federal customer data.
+!!! quote ""
+    Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that would likely negatively affect the confidentiality, integrity, or availability of federal customer data.
 
 
 
@@ -1107,7 +1426,7 @@ tags:
 
     ---
     **Terms:** [Federal Customer Data](../definitions/#federal-customer-data){ data-preview }, [Information Resource](../definitions/#information-resource){ data-preview }, [Likely](../definitions/#likely){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }
-### Removing Unwanted Data
+#### Removing Unwanted Data
 
 ??? abstract "KSI-SVC-RUD"
     **Changelog:**
@@ -1124,12 +1443,12 @@ tags:
 
 
 
-!!! quote ""
-    === "Class B"
-        **Optional:** Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; this typically applies when a customer spills information or when a customer seeks to remove information from a service due to a change in usage.
+**Class A:** MAY · 
+**Class B:** MAY · 
+**Class C:** MUST
 
-    === "Class C"
-        Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; this typically applies when a customer spills information or when a customer seeks to remove information from a service due to a change in usage.
+!!! quote ""
+    Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; this typically applies when a customer spills information or when a customer seeks to remove information from a service due to a change in usage.
 
 
 
@@ -1137,10 +1456,14 @@ tags:
 
     ---
     **Terms:** [Federal Customer Data](../definitions/#federal-customer-data){ data-preview }, [Promptly](../definitions/#promptly){ data-preview }
-### Securing Information
+#### Securing Information
 
 ??? abstract "KSI-SVC-SIN"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -1154,6 +1477,12 @@ tags:
 
 
 
+**Class A:** MUST · 
+**Class B:** MUST · 
+**Class C:** MUST
+
+**Force:** MUST
+
 !!! quote ""
     Information is encrypted or otherwise secured from unwanted access or modification.
 
@@ -1161,7 +1490,7 @@ tags:
 
     **Related SP 800-53 Controls:** [AC-11](controls/access-control.md#ac-11){ data-preview }, [AC-11 (01)](controls/access-control.md#ac-11-01){ data-preview }, [AC-17 (02)](controls/access-control.md#ac-17-02){ data-preview }, [AC-19 (05)](controls/access-control.md#ac-19-05){ data-preview }, [AC-21](controls/access-control.md#ac-21){ data-preview }, [CP-09 (08)](controls/contingency-planning.md#cp-09-08){ data-preview }, [IR-09 (04)](controls/incident-response.md#ir-09-04){ data-preview }, [SC-13](controls/system-and-communications-protection.md#sc-13){ data-preview }, [SC-20](controls/system-and-communications-protection.md#sc-20){ data-preview }, [SC-21](controls/system-and-communications-protection.md#sc-21){ data-preview }, [SC-22](controls/system-and-communications-protection.md#sc-22){ data-preview }, [SC-23](controls/system-and-communications-protection.md#sc-23){ data-preview }, [SC-28](controls/system-and-communications-protection.md#sc-28){ data-preview }, [SC-28 (01)](controls/system-and-communications-protection.md#sc-28-01){ data-preview }, [SC-04](controls/system-and-communications-protection.md#sc-04){ data-preview }, [SC-07 (18)](controls/system-and-communications-protection.md#sc-07-18){ data-preview }, [SC-08](controls/system-and-communications-protection.md#sc-08){ data-preview }, [SC-08 (01)](controls/system-and-communications-protection.md#sc-08-01){ data-preview }, [SI-04 (18)](controls/system-and-information-integrity.md#si-04-18){ data-preview }
 
-### Validating Communications
+#### Validating Communications
 
 ??? abstract "KSI-SVC-VCM"
     **Changelog:**
@@ -1178,12 +1507,12 @@ tags:
 
 
 
-!!! quote ""
-    === "Class B"
-        **Optional:** The authenticity and integrity of communications between machine-based information resources is persistently validated using automation.
+**Class A:** MAY · 
+**Class B:** MAY · 
+**Class C:** MUST
 
-    === "Class C"
-        The authenticity and integrity of communications between machine-based information resources is persistently validated using automation.
+!!! quote ""
+    The authenticity and integrity of communications between machine-based information resources is persistently validated using automation.
 
 
 
@@ -1191,10 +1520,14 @@ tags:
 
     ---
     **Terms:** [Information Resource](../definitions/#information-resource){ data-preview }, [Machine-Based (Information Resources)](../definitions/#machine-based-information-resources){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }, [Validation](../definitions/#validation){ data-preview }
-### Validating Resource Integrity
+#### Validating Resource Integrity
 
 ??? abstract "KSI-SVC-VRI"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added force_by_class attributes. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -1207,6 +1540,10 @@ tags:
 
 
 
+
+**Class A:** MAY · 
+**Class B:** MUST · 
+**Class C:** MUST
 
 !!! quote ""
     Use cryptographic methods to validate the integrity of machine-based information resources.

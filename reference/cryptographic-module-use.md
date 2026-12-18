@@ -6,7 +6,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Cryptographic Module Use
 
@@ -38,7 +38,7 @@ These rules apply to providers for FedRAMP Certifications.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span><span class="subset-applicability__tag">Class A</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -64,6 +64,11 @@ These rules apply to providers for FedRAMP Certifications.
 
 
 
+    **Artifacts:**
+
+    - List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of such modules.
+
+
     **Related SP 800-53 Controls:** [AU-09 (03)](controls/audit-and-accountability.md#au-09-03){ data-preview }, [CM-03 (06)](controls/configuration-management.md#cm-03-06){ data-preview }, [IA-07](controls/identification-and-authentication.md#ia-07){ data-preview }, [SC-28 (01)](controls/system-and-communications-protection.md#sc-28-01){ data-preview }, [SC-08 (01)](controls/system-and-communications-protection.md#sc-08-01){ data-preview }
 
     ---
@@ -79,7 +84,7 @@ These rules apply to providers for FedRAMP Certifications.
     { data-search-exclude }
 
 
-    - **2026-10-05:** Added a note clarifying that new algorithms in update streams of modules are not included in the scope of updates to  validated cryptographic modules.
+    - **2026-10-05:** Added a note clarifying that new algorithms in update streams of modules are not included in the scope of updates to validated cryptographic modules.
     { data-search-exclude }
 
 
@@ -91,24 +96,59 @@ These rules apply to providers for FedRAMP Certifications.
 
 !!! quote ""
     === "Class A"
-        Providers with Class A Certifications [MAY](../definitions/#may){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+        Providers [MAY](../definitions/#may){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+
+        ---
+
+        _**Note:** Cryptographic modules include specific algorithms by definition; if an update stream of a cryptographic module adds new algorithms that were not previously validated then those algorithms can not be considered within the scope of update stream usage under these rules as they are new algorithms within the module that have never been validated._
+
+        **Artifacts:**
+
+        - List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of such modules.
+
+        **Related SP 800-53 Controls:** [AC-18](controls/access-control.md#ac-18){ data-preview }, [AU-09 (03)](controls/audit-and-accountability.md#au-09-03){ data-preview }, [IA-07](controls/identification-and-authentication.md#ia-07){ data-preview }, [SC-28 (01)](controls/system-and-communications-protection.md#sc-28-01){ data-preview }, [SC-08 (01)](controls/system-and-communications-protection.md#sc-08-01){ data-preview }
 
     === "Class B"
-        Providers with Class B Certifications [MAY](../definitions/#may){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+        Providers [MAY](../definitions/#may){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+
+        ---
+
+        _**Note:** Cryptographic modules include specific algorithms by definition; if an update stream of a cryptographic module adds new algorithms that were not previously validated then those algorithms can not be considered within the scope of update stream usage under these rules as they are new algorithms within the module that have never been validated._
+
+        **Artifacts:**
+
+        - List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of such modules.
+
+        **Related SP 800-53 Controls:** [AC-18](controls/access-control.md#ac-18){ data-preview }, [AU-09 (03)](controls/audit-and-accountability.md#au-09-03){ data-preview }, [IA-07](controls/identification-and-authentication.md#ia-07){ data-preview }, [SC-28 (01)](controls/system-and-communications-protection.md#sc-28-01){ data-preview }, [SC-08 (01)](controls/system-and-communications-protection.md#sc-08-01){ data-preview }
 
     === "Class C"
-        Providers with Class C Certifications [SHOULD](../definitions/#should){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+        Providers [SHOULD](../definitions/#should){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+
+        ---
+
+        _**Note:** Cryptographic modules include specific algorithms by definition; if an update stream of a cryptographic module adds new algorithms that were not previously validated then those algorithms can not be considered within the scope of update stream usage under these rules as they are new algorithms within the module that have never been validated._
+
+        **Artifacts:**
+
+        - List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of such modules.
+
+        **Related SP 800-53 Controls:** [AC-18](controls/access-control.md#ac-18){ data-preview }, [AU-09 (03)](controls/audit-and-accountability.md#au-09-03){ data-preview }, [IA-07](controls/identification-and-authentication.md#ia-07){ data-preview }, [SC-28 (01)](controls/system-and-communications-protection.md#sc-28-01){ data-preview }, [SC-08 (01)](controls/system-and-communications-protection.md#sc-08-01){ data-preview }
 
     === "Class D"
-        Providers with Class D Certifications [MUST](../definitions/#must){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+        Providers [MUST](../definitions/#must){ data-preview } use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when using cryptographic services to protect federal customer data.
+
+        ---
+
+        _**Note:** Cryptographic modules include specific algorithms by definition; if an update stream of a cryptographic module adds new algorithms that were not previously validated then those algorithms can not be considered within the scope of update stream usage under these rules as they are new algorithms within the module that have never been validated._
+
+        **Artifacts:**
+
+        - List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of such modules.
+
+        **Related SP 800-53 Controls:** [AC-18](controls/access-control.md#ac-18){ data-preview }, [AU-09 (03)](controls/audit-and-accountability.md#au-09-03){ data-preview }, [IA-07](controls/identification-and-authentication.md#ia-07){ data-preview }, [SC-28 (01)](controls/system-and-communications-protection.md#sc-28-01){ data-preview }, [SC-08 (01)](controls/system-and-communications-protection.md#sc-08-01){ data-preview }
 
 
-    ---
-
-    _**Note:** Cryptographic modules include specific algorithms by definition; if an update stream of a cryptographic module adds new algorithms that were not previously validated then those algorithms can not be considered within the scope of update stream usage under these rules as they are new algorithms within the module that have never been validated._
-
-
-    **Related SP 800-53 Controls:** [AC-18](controls/access-control.md#ac-18){ data-preview }, [AU-09 (03)](controls/audit-and-accountability.md#au-09-03){ data-preview }, [IA-07](controls/identification-and-authentication.md#ia-07){ data-preview }, [SC-28 (01)](controls/system-and-communications-protection.md#sc-28-01){ data-preview }, [SC-08 (01)](controls/system-and-communications-protection.md#sc-08-01){ data-preview }
+    **This rule also applies for Class A.**
 
     ---
     **Terms:** [Federal Customer Data](../definitions/#federal-customer-data){ data-preview }, [Validation](../definitions/#validation){ data-preview }
@@ -128,6 +168,11 @@ These rules apply to providers for FedRAMP Certifications.
 !!! quote ""
     Providers [SHOULD](../definitions/#should){ data-preview } configure agency tenants by default to use cryptographic services that use cryptographic modules or update streams of cryptographic modules with active validations under the NIST Cryptographic Module Validation Program when such modules are available.
 
+
+
+    **Artifacts:**
+
+    - List of cryptographic modules used by default including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of such modules.
 
     ---
     **Terms:** [Validation](../definitions/#validation){ data-preview }

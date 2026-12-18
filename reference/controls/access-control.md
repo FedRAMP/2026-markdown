@@ -4,7 +4,7 @@ tags:
   - Controls
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Access Control (AC)
 
@@ -48,6 +48,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     - **a.** Define and document the types of accounts allowed and specifically prohibited for use within the system;
     - **b.** Assign account managers;
@@ -87,6 +91,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Support the management of system accounts using [Assignment: organization-defined automated mechanisms].
 
@@ -106,6 +114,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Automatically [Selection: one of: remove; disable] temporary and emergency accounts after [Assignment: organization-defined time period].
 
@@ -123,6 +135,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -149,6 +165,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Automatically audit account creation, modification, enabling, disabling, and removal actions.
 
@@ -166,6 +186,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -200,6 +224,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -239,6 +267,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Only permit the use of shared and group accounts that meet [Assignment: organization-defined conditions].
 
@@ -258,6 +290,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Enforce [Assignment: organization-defined circumstances and/or usage conditions] for [Assignment: organization-defined system accounts].
 
@@ -275,6 +311,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -297,6 +337,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Disable accounts of individuals within [Assignment: organization-defined time period] of discovery of [Assignment: organization-defined significant risks].
 
@@ -314,6 +358,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -1057,6 +1105,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Employ the principle of least privilege, allowing only authorized accesses for users (or processes acting on behalf of users) that are necessary to accomplish assigned organizational tasks.
 
@@ -1104,6 +1156,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Require that users of system accounts (or roles) with access to [Assignment: organization-defined security functions or security-relevant information] use non-privileged accounts or roles, when accessing nonsecurity functions.
 
@@ -1126,6 +1182,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -1160,6 +1220,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -1216,6 +1280,10 @@ This page contains all **131** controls and control enhancements in the Access C
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
 !!! quote ""
     Prevent the following software from executing at higher privilege levels than users executing the software: [Assignment: organization-defined software].
 
@@ -1257,6 +1325,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""
@@ -1796,6 +1868,10 @@ This page contains all **131** controls and control enhancements in the Access C
 
 <div class="subset-applicability full-control-baselines" role="group" aria-label="FedRAMP Rev5 baseline applicability">
 <span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">FedRAMP Rev5 Baselines:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
+</div>
+
+<div class="subset-applicability full-control-annual-assessment" role="group" aria-label="Annual assessment">
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Must Be Assessed Annually:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span>
 </div>
 
 !!! quote ""

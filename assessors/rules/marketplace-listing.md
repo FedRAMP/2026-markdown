@@ -8,7 +8,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Marketplace Listing
 
@@ -76,6 +76,12 @@ These rules apply to independent assessment services seeking a listing in the Fe
     1. Types of independent services offered
     1. Optional: Positive attestations from customers or customer references
 
+
+
+    **Artifacts:**
+
+    - URL to the human-readable data.
+    - URL to the machine-readable data.
 
 ### Listing Requests for Assessors
 

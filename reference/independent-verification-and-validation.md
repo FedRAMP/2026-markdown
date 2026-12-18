@@ -7,7 +7,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Independent Verification and Validation
 
@@ -68,25 +68,9 @@ These rules apply to cloud service providers obtaining and maintaining any FedRA
 
 
 !!! quote ""
-    === "Class A"
-        Providers with Class A Certifications [MAY](../definitions/#may){ data-preview } persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
+    Providers [MUST](../definitions/#must){ data-preview } persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
 
-        **Timeframe:** 1 year
-
-    === "Class B"
-        Providers with Class B Certifications [MUST](../definitions/#must){ data-preview } persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
-
-        **Timeframe:** 1 year
-
-    === "Class C"
-        Providers with Class C Certifications [MUST](../definitions/#must){ data-preview } persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
-
-        **Timeframe:** 1 year
-
-    === "Class D"
-        Providers with Class D Certifications [MUST](../definitions/#must){ data-preview } persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a FedRAMP Recognized independent assessment service OR FedRAMP at least once per year; this is a FedRAMP independent assessment.
-
-        **Timeframe:** 1 year
+    **Timeframe:** 1 year
 
 
     ---
@@ -422,7 +406,7 @@ These rules apply to providers for FedRAMP 20x Certifications.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -430,6 +414,10 @@ These rules apply to providers for FedRAMP 20x Certifications.
 
 ??? abstract "IVV-CSX-AIA"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Added to Class A and clarified that a FedRAMP independent assessment is not expected for Class A. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
@@ -441,23 +429,25 @@ These rules apply to providers for FedRAMP 20x Certifications.
 
 !!! quote ""
     === "Class A"
-        Providers with 20x Class A Certifications [MUST](../definitions/#must){ data-preview } meet the expectations of their underlying alternative security framework as part of their persistent independent verification and validation assessment.
+        Providers [MUST](../definitions/#must){ data-preview } meet the expectations of their underlying alternative security framework as part of their persistent independent verification and validation assessment; a separate FedRAMP independent assessment is not necessary.
 
     === "Class B"
-        Providers with 20x Class B Certifications [MUST](../definitions/#must){ data-preview } include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
+        Providers [MUST](../definitions/#must){ data-preview } include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
 
         **Timeframe:** 1 year
 
     === "Class C"
-        Providers with 20x Class C Certifications [MUST](../definitions/#must){ data-preview } include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
+        Providers [MUST](../definitions/#must){ data-preview } include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
 
         **Timeframe:** 1 year
 
     === "Class D"
-        Providers with 20x Class D Certifications [MUST](../definitions/#must){ data-preview } include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
+        Providers [MUST](../definitions/#must){ data-preview } include all Key Security Indicators in a FedRAMP independent assessment at least once per year.
 
         **Timeframe:** 1 year
 
+
+    **This rule also applies for Class A.**
 
     ---
     **Terms:** [FedRAMP Independent Assessment](../definitions/#fedramp-independent-assessment){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }
@@ -487,7 +477,7 @@ These rules apply to providers for FedRAMP Rev5 Certifications.
 
 !!! quote ""
     === "Class B"
-        Providers with Rev5 Class B Certifications [MUST](../definitions/#must){ data-preview } include the following Rev5 Controls in a FedRAMP independent assessment at least once per year:
+        Providers [MUST](../definitions/#must){ data-preview } include the following Rev5 Controls in a FedRAMP independent assessment at least once per year:
 
         **Timeframe:** 1 year
 
@@ -541,7 +531,7 @@ These rules apply to providers for FedRAMP Rev5 Certifications.
                 - `SI-03` ([Malicious Code Protection](controls/system-and-information-integrity.md#si-03){ data-preview })
         
     === "Class C"
-        Providers with Rev5 Class C Certifications [MUST](../definitions/#must){ data-preview } include the following Rev5 Controls in a FedRAMP independent assessment at least once per year:
+        Providers [MUST](../definitions/#must){ data-preview } include the following Rev5 Controls in a FedRAMP independent assessment at least once per year:
 
         **Timeframe:** 1 year
 
@@ -641,7 +631,7 @@ These rules apply to providers for FedRAMP Rev5 Certifications.
                 - `SI-10` ([Information Input Validation](controls/system-and-information-integrity.md#si-10){ data-preview })
         
     === "Class D"
-        Providers with Rev5 Class D Certifications [MUST](../definitions/#must){ data-preview } include the following Rev5 Controls in a FedRAMP independent assessment at least once per year:
+        Providers [MUST](../definitions/#must){ data-preview } include the following Rev5 Controls in a FedRAMP independent assessment at least once per year:
 
         **Timeframe:** 1 year
 

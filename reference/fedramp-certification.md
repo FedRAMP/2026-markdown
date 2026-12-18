@@ -6,7 +6,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # FedRAMP Certification
 
@@ -15,7 +15,7 @@ This ruleset explains how cloud service offerings obtain and maintain FedRAMP Ce
 **Subsets**
 
 - [General Provider Responsibilities](#general-provider-responsibilities)
-- [FedRAMP Class A Certification Rules](#fedramp-class-a-certification-rules)
+- [20x Class A-Specific Provider Responsibilities](#20x-class-a-specific-provider-responsibilities)
 - [Applying for FedRAMP Certification](#applying-for-fedramp-certification)
 - [Applying for FedRAMP Certification with an Agency Sponsor](#applying-for-fedramp-certification-with-an-agency-sponsor)
 - [Changing Certification Class](#changing-certification-class)
@@ -82,6 +82,10 @@ These rules apply to cloud service providers obtaining and maintaining any FedRA
     { data-search-exclude }
 
 
+    - **2026-12-03:** Clarified that the entire SDR Ruleset is applicable, not just a specific top-level SDR rule. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/62))
+    { data-search-exclude }
+
+
     - **2026-06-25:** Removed dangling mention of Class B from a last-minute merger of rules; apologies for confusion, this rule applies to all classes.
     { data-search-exclude }
 
@@ -95,15 +99,15 @@ These rules apply to cloud service providers obtaining and maintaining any FedRA
 
 
 !!! quote ""
-    Providers seeking a Certification [MUST](../definitions/#must){ data-preview } supply a complete FedRAMP Certification Package to FedRAMP for initial certification; the FedRAMP Certification Package [MUST](../definitions/#must){ data-preview } include at least the following information:
+    Providers [MUST](../definitions/#must){ data-preview } supply a complete FedRAMP Certification Package to FedRAMP for initial certification; the FedRAMP Certification Package [MUST](../definitions/#must){ data-preview } include at least the following information:
 
     1. Information about the Cloud Service Offering following [CPO-CSO-OVR (Overview of the Cloud Service Offering)](certification-package-overview.md#overview-of-the-cloud-service-offering){ data-preview }
-    1. Implementation, Validation, and Assessment information for each relevant FedRAMP requirement/control/ksi as defined in [SDR-CSO-FRR (FedRAMP Rules)](security-decision-record.md#fedramp-rules){ data-preview }
+    1. A Security Decision Record (SDR) that includes all required information for each applicable FedRAMP Practice, following the applicable rules in the SDR Ruleset
     1. A real or example Ongoing Certification Report following [CCM-OCR-AVL (Report Availability)](collaborative-continuous-monitoring.md#report-availability){ data-preview }
 
 
     ---
-    **Terms:** [Certification Package](../definitions/#certification-package){ data-preview }, [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }, [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [Initial Certification](../definitions/#initial-certification){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }, [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }, [Validation](../definitions/#validation){ data-preview }
+    **Terms:** [Certification Package](../definitions/#certification-package){ data-preview }, [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }, [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [FedRAMP Practices](../definitions/#fedramp-practices){ data-preview }, [Initial Certification](../definitions/#initial-certification){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }, [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }
 ### FedRAMP JSON Schemas
 
 ??? abstract "FRC-CSO-JSN"
@@ -179,7 +183,7 @@ These rules apply to cloud service providers obtaining and maintaining any FedRA
 
     ---
     **Terms:** [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }
-## FedRAMP Class A Certification Rules {#fedramp-class-a-certification-rules}
+## 20x Class A-Specific Provider Responsibilities {#20x-class-a-specific-provider-responsibilities}
 
 These are specific rules that apply to providers seeking FedRAMP Class A Certifications.
 
@@ -204,7 +208,7 @@ These are specific rules that apply to providers seeking FedRAMP Class A Certifi
 
 
 !!! quote ""
-    Providers seeking a FedRAMP Class A Certification [MUST](../definitions/#must){ data-preview } have completed a certification or equivalent process, including an independent assessment if applicable, from one of the following alternative security frameworks within the past 12 months:
+    Providers [MUST](../definitions/#must){ data-preview } have completed a certification or equivalent process, including an independent assessment if applicable, from one of the following alternative security frameworks within the past 12 months:
 
     1. FedRAMP Rev5 (including FedRAMP Ready) at any historical Impact Level
     1. SOC 2 Type II
@@ -227,7 +231,7 @@ These are specific rules that apply to providers seeking FedRAMP Class A Certifi
 
 
 !!! quote ""
-    Providers seeking a FedRAMP Class A Certification [MUST](../definitions/#must){ data-preview } supply the following materials from their alternative security framework assessment to all necessary parties:
+    Providers [MUST](../definitions/#must){ data-preview } supply the following materials from their alternative security framework assessment to all necessary parties:
 
     1. SOC 2 Type II: Complete report, bridge or gap letter (if applicable), verified audit engagement documentation, estimated schedule for upcoming report, supplemental compliance evidence (if applicable)
     1. FedRAMP Ready: Readiness Assessment Report, Security Assessment Plan, and any other materials required by FedRAMP.
@@ -236,151 +240,25 @@ These are specific rules that apply to providers seeking FedRAMP Class A Certifi
 
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Verification](../definitions/#verification){ data-preview }
-### Mandatory FedRAMP Rules for Class A
+### Class A Key Security Indicators
 
-??? abstract "FRC-CLA-MFR"
+??? abstract "FRC-CLA-KSI"
     **Changelog:**
     { data-search-exclude }
 
 
-    - **2026-10-31:** Added SDR-CSX-KSI to list of requirements because folks need a rule that explains how to document the key security indicators!
-    { data-search-exclude }
-
-
-    - **2026-07-14:** Clarified that providers MUST address the Key Security Indicators even if they intend to pursue a Rev 5 Program Certification path in the future.
-    { data-search-exclude }
-
-
-    - **2026-07-01:** Removed reference to Independent Verification and Validation: IVV-CSF-AIA (Annual Independent Assessments for Rev5); Removed CDS-CSO-AVR (Availability Reporting) since this rule is defined as SHOULD and included in FRC-CLA-RFR (Recommended FedRAMP Rules for Class A)
-    { data-search-exclude }
-
-
-    - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
+    - **2026-12-01:** New rule for tuneup of Class A requirements. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
     { data-search-exclude }
 
 
 
 
 !!! quote ""
-    Providers seeking a Class A FedRAMP Certification [MUST](../definitions/#must){ data-preview } address all rules in this FedRAMP Class A Certification subset (FRC-CLA) AND the following additional FedRAMP Class A rules; the appropriate artifacts or information mapping for all rules [MUST](../definitions/#must){ data-preview } be supplied in the FedRAMP Certification Package.
-
-    1. FedRAMP Certification: [FRC-CSO-PKG (FedRAMP Certification Package)](#fedramp-certification-package){ data-preview }
-    1. FedRAMP Certification: [FRC-CSO-JSN (FedRAMP JSON Schemas)](#fedramp-json-schemas){ data-preview }
-    1. FedRAMP Certification: [FRC-CSO-POP (Pick One Program Certification Type)](#pick-one-program-certification-type){ data-preview }
-    1. Minimum Assessment Scope: [MAS-CSO-IIR (Identify Information Resources)](minimum-assessment-scope.md#identify-information-resources){ data-preview }
-    1. Certification Data Sharing: [CDS-CSO-PUB (Public Information)](certification-data-sharing.md#public-information){ data-preview }
-    1. Certification Data Sharing: [CDS-CSO-UTC (Use Trust Centers)](certification-data-sharing.md#use-trust-centers){ data-preview }
-    1. Certification Data Sharing: [CDS-UTC-AAD (Agency Access Denial)](certification-data-sharing.md#agency-access-denial){ data-preview }
-    1. Addressing FedRAMP Communication: [AFC-CSO-INB (Maintain a FedRAMP Security Inbox)](addressing-fedramp-communication.md#maintain-a-fedramp-security-inbox){ data-preview }
-    1. Addressing FedRAMP Communication: [AFC-CSO-RCV (Receive Email Without Disruption)](addressing-fedramp-communication.md#receive-email-without-disruption){ data-preview }
-    1. Addressing FedRAMP Communication: [AFC-CSO-CRA (Complete Required Actions)](addressing-fedramp-communication.md#complete-required-actions){ data-preview }
-    1. Incident Evaluation and Communication: [IEC-CSO-EFR (Evaluate FedRAMP Reportability)](incident-evaluation-and-communication.md#evaluate-fedramp-reportability){ data-preview }
-    1. Incident Evaluation and Communication: [IEC-CSO-FIR (Final Incident Report)](incident-evaluation-and-communication.md#final-incident-report){ data-preview }
-    1. Vulnerability Detection and Response: [VDR-CSO-DET (Vulnerability Detection)](vulnerability-detection-and-response.md#vulnerability-detection){ data-preview }
-    1. Collaborative Continuous Monitoring: [CCM-OCR-AVL (Report Availability)](collaborative-continuous-monitoring.md#report-availability){ data-preview }
-    1. Collaborative Continuous Monitoring: [CCM-OCR-NRD (Next Report Date)](collaborative-continuous-monitoring.md#next-report-date){ data-preview }
-    1. Independent Verification and Validation: [IVV-CSX-AIA (Annual Independent Assessments for 20x)](independent-verification-and-validation.md#annual-independent-assessments-for-20x){ data-preview }
-    1. Security Decision Record: [SDR-CSX-KSI (Key Security Indicators)](security-decision-record.md#key-security-indicators){ data-preview }
-    1. Key Security Indicators: [KSI-CMT-LMC (Logging Changes)](key-security-indicators.md#logging-changes){ data-preview }
-    1. Key Security Indicators: [KSI-CNA-RNT (Restricting Network Traffic)](key-security-indicators.md#restricting-network-traffic){ data-preview }
-    1. Key Security Indicators: [KSI-CED-RAT (Reviewing All Training)](key-security-indicators.md#reviewing-all-training){ data-preview }
-    1. Key Security Indicators: [KSI-IAM-AAM (Automating Account Management)](key-security-indicators.md#automating-account-management){ data-preview }
-    1. Key Security Indicators: [KSI-IAM-APM (Adopting Passwordless Methods)](key-security-indicators.md#adopting-passwordless-methods){ data-preview }
-    1. Key Security Indicators: [KSI-INR-RIR (Reviewing Incident Response Procedures)](key-security-indicators.md#reviewing-incident-response-procedures){ data-preview }
-    1. Key Security Indicators: [KSI-SVC-SIN (Securing Information)](key-security-indicators.md#securing-information){ data-preview }
+    Providers [MUST](../definitions/#must){ data-preview } address the 3 required Key Security Indicators along with any 5 optional Key Security Indicators of their choice in their Security Decision Record.
 
 
     ---
-
-    _**Notes:**_
-
-    - _Some of these specific FedRAMP rules may not have similar counterparts in external frameworks and providers will need to implement new processes to follow these rules._
-    - _In general, for each of these FedRAMP requirements, providers should include a sufficiently detailed summary that reviewers will not need to dig into the related security framework materials to understand the related decisions - just saying "see SOC 2 report" is not particularly helpful._
-    - _Information about how the provider addresses the included Key Security Indicators are required to receive a class A certification even if the provider intends to pursue a Rev 5 Program Certification path in the future._
-    ---
-    **Terms:** [Artifacts](../definitions/#artifacts){ data-preview }, [Certification Data](../definitions/#certification-data){ data-preview }, [Certification Package](../definitions/#certification-package){ data-preview }, [Certification Path](../definitions/#certification-path){ data-preview }, [Certification Type](../definitions/#certification-type){ data-preview }, [FedRAMP Security Inbox](../definitions/#fedramp-security-inbox){ data-preview }, [Final Incident Report (FIR)](../definitions/#final-incident-report-fir){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Information Resource](../definitions/#information-resource){ data-preview }, [Initial Incident Report (IIR)](../definitions/#initial-incident-report-iir){ data-preview }, [Minimum Assessment Scope](../definitions/#minimum-assessment-scope){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }, [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }, [Trust Center](../definitions/#trust-center){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }, [Vulnerability Detection](../definitions/#vulnerability-detection){ data-preview }, [Vulnerability Response](../definitions/#vulnerability-response){ data-preview }
-### Recommended FedRAMP Rules for Class A
-
-??? abstract "FRC-CLA-RFR"
-    **Changelog:**
-    { data-search-exclude }
-
-
-    - **2026-10-31:** CPO-CSF-CPM (Certification Package Maintenance for Rev5) was removed.
-    { data-search-exclude }
-
-
-    - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
-    { data-search-exclude }
-
-
-
-
-!!! quote ""
-    Providers seeking a Class A FedRAMP Certification [SHOULD](../definitions/#should){ data-preview } address the following additional recommended FedRAMP Class A rules (if applicable):
-
-    1. Certification Data Sharing: [CDS-CSO-AVR (Availability Reporting)](certification-data-sharing.md#availability-reporting){ data-preview }
-    1. Certification Package Overview: [CPO-CSX-CPM (Certification Package Maintenance for 20x)](certification-package-overview.md#certification-package-maintenance-for-20x){ data-preview }
-    1. Incident Evaluation and Communication: [IEC-CSO-IIR (Initial Incident Report)](incident-evaluation-and-communication.md#initial-incident-report){ data-preview }
-    1. Incident Evaluation and Communication: [IEC-CSO-OIR (Ongoing Incident Reports)](incident-evaluation-and-communication.md#ongoing-incident-reports){ data-preview }
-    1. Vulnerability Detection and Response: [VDR-TFR-MVX (Persistent Machine Verification and Validation for 20x)](vulnerability-detection-and-response.md#persistent-machine-verification-and-validation-for-20x){ data-preview }
-    1. Vulnerability Detection and Response: [VDR-TFR-PCD (Persistently Complete Detection)](vulnerability-detection-and-response.md#persistently-complete-detection){ data-preview }
-    1. Vulnerability Detection and Response: [VDR-TFR-PDD (Persistent Drift Detection)](vulnerability-detection-and-response.md#persistent-drift-detection){ data-preview }
-    1. Vulnerability Detection and Response: [VDR-TFR-PSD (Persistent Sample Detection)](vulnerability-detection-and-response.md#persistent-sample-detection){ data-preview }
-    1. Vulnerability Detection and Response: [VDR-TFR-PVR (Mitigation and Remediation Expectations)](vulnerability-detection-and-response.md#mitigation-and-remediation-expectations){ data-preview }
-    1. Vulnerability Evaluation and Reporting: [VER-TFR-EVU (Evaluate Vulnerabilities Quickly)](vulnerability-evaluation-and-reporting.md#evaluate-vulnerabilities-quickly){ data-preview }
-
-
-    ---
-    **Terms:** [Certification Data](../definitions/#certification-data){ data-preview }, [Certification Package](../definitions/#certification-package){ data-preview }, [Drift](../definitions/#drift){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Initial Incident Report (IIR)](../definitions/#initial-incident-report-iir){ data-preview }, [Ongoing Incident Report (OIR)](../definitions/#ongoing-incident-report-oir){ data-preview }, [Persistently](../definitions/#persistently){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }, [Vulnerability Detection](../definitions/#vulnerability-detection){ data-preview }, [Vulnerability Response](../definitions/#vulnerability-response){ data-preview }
-### Address Optional FedRAMP Rules for Class A
-
-??? abstract "FRC-CLA-OFR"
-    **Changelog:**
-    { data-search-exclude }
-
-
-    - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
-    { data-search-exclude }
-
-
-
-
-!!! quote ""
-    Providers seeking a Class A FedRAMP Certification [MAY](../definitions/#may){ data-preview } address the following additional optional FedRAMP Class A rules (if applicable):
-
-    1. Collaborative Continuous Monitoring: [CCM-QTR-MTG (Quarterly Review Meeting)](collaborative-continuous-monitoring.md#quarterly-review-meeting){ data-preview }
-    1. Certification Data Sharing: [CDS-CSO-PSM (Per-Service Certification Materials)](certification-data-sharing.md#per-service-certification-materials){ data-preview }
-    1. Cryptographic Module Use: [CMU-CSO-UVM (Using Validated Cryptographic Modules)](cryptographic-module-use.md#using-validated-cryptographic-modules){ data-preview }
-    1. FedRAMP Certification: [FRC-APP-FIA (Fresh Independent Assessment)](#fresh-independent-assessment){ data-preview }
-    1. Independent Verification and Validation: [IVV-CSO-FIA (FedRAMP Independent Assessments)](independent-verification-and-validation.md#fedramp-independent-assessments){ data-preview }
-    1. Security Decision Record: [SDR-CSX-KMT (Key Security Indicator Metrics)](security-decision-record.md#key-security-indicator-metrics){ data-preview }
-    1. Vulnerability Evaluation and Reporting: [VER-TFR-IRI (Internet-Reachable Incidents)](vulnerability-evaluation-and-reporting.md#internet-reachable-incidents){ data-preview }
-    1. Vulnerability Evaluation and Reporting: [VER-TFR-MRH (Historical Activity)](vulnerability-evaluation-and-reporting.md#historical-activity){ data-preview }
-    1. Vulnerability Evaluation and Reporting: [VER-TFR-NRI (Non-Internet-Reachable Incidents)](vulnerability-evaluation-and-reporting.md#non-internet-reachable-incidents){ data-preview }
-
-
-    ---
-    **Terms:** [Certification Data](../definitions/#certification-data){ data-preview }, [FedRAMP Independent Assessment](../definitions/#fedramp-independent-assessment){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Quarterly Review](../definitions/#quarterly-review){ data-preview }, [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }
-### Optional Independent Verification and Validation
-
-??? abstract "FRC-CLA-IVV"
-    **Changelog:**
-    { data-search-exclude }
-
-
-    - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
-    { data-search-exclude }
-
-
-
-
-!!! quote ""
-    Providers seeking a FedRAMP Class A Certification [MAY](../definitions/#may){ data-preview } have the FedRAMP Certification Package independently verified and validated by a FedRAMP Recognized assessor before submission to FedRAMP.
-
-
-    ---
-    **Terms:** [Certification Package](../definitions/#certification-package){ data-preview }, [FedRAMP Recognized](../definitions/#fedramp-recognized){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }
+    **Terms:** [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }
 ## Applying for FedRAMP Certification {#applying-for-fedramp-certification}
 
 These rules apply to cloud service providers who have met all other relevant rules and are ready to apply for any FedRAMP Certification.
@@ -459,6 +337,10 @@ These rules apply to cloud service providers who have met all other relevant rul
     { data-search-exclude }
 
 
+    - **2026-12-01:** Clarified that initial FedRAMP independent assessment is not expected for Class A. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/59))
+    { data-search-exclude }
+
+
     - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
     { data-search-exclude }
 
@@ -466,26 +348,12 @@ These rules apply to cloud service providers who have met all other relevant rul
 
 
 !!! quote ""
-    === "Class A"
-        Providers seeking Class A Certification [MAY](../definitions/#may){ data-preview } supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
+    Providers [MUST](../definitions/#must){ data-preview } supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
 
-        **Timeframe:** 3 months
+    **Timeframe:** 3 months
 
-    === "Class B"
-        Providers seeking Class B Certification [MUST](../definitions/#must){ data-preview } supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
 
-        **Timeframe:** 3 months
-
-    === "Class C"
-        Providers seeking Class C Certification [MUST](../definitions/#must){ data-preview } supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
-
-        **Timeframe:** 3 months
-
-    === "Class D"
-        Providers seeking Class D Certification [MUST](../definitions/#must){ data-preview } supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessment service within the previous 3 months.
-
-        **Timeframe:** 3 months
-
+    **This rule does not apply for Class A.**
 
     ---
     **Terms:** [FedRAMP Independent Assessment](../definitions/#fedramp-independent-assessment){ data-preview }, [FedRAMP Recognized](../definitions/#fedramp-recognized){ data-preview }
@@ -529,6 +397,8 @@ These rules apply to cloud service providers who have met all other relevant rul
     Providers [MAY](../definitions/#may){ data-preview } freshen a stale initial independent verification and validation assessment by having a FedRAMP Recognized independent assessment service review any changes between the original assessment and the current status of the cloud service offering in place of a full re-assessment, UNLESS the stale assessment is more than 9 months old.
 
 
+    **This rule does not apply for Class A.**
+
     ---
     **Terms:** [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }, [FedRAMP Recognized](../definitions/#fedramp-recognized){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }
 ## Applying for FedRAMP Certification with an Agency Sponsor {#applying-for-fedramp-certification-with-an-agency-sponsor}
@@ -556,7 +426,7 @@ These rules apply to cloud service providers with an Agency Sponsor who have met
 
 
 !!! quote ""
-    Providers seeking a FedRAMP Rev5 Agency Certification [MUST](../definitions/#must){ data-preview } have completed the Authorization to Operate (ATO) process with their agency sponsor for the cloud service offering, concluding with a formal signed ATO letter that the agency has sent over official government channels to FedRAMP.
+    Providers [MUST](../definitions/#must){ data-preview } have completed the Authorization to Operate (ATO) process with their agency sponsor for the cloud service offering, concluding with a formal signed ATO letter that the agency has sent over official government channels to FedRAMP.
 
 
     ---
@@ -566,9 +436,9 @@ These rules apply to cloud service providers with an Agency Sponsor who have met
 These rules apply to cloud service providers when changing their FedRAMP Certification Class.
 
 <div class="subset-applicability" role="group" aria-label="Applicability">
-<span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Rev5</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Rev5</span><span class="subset-applicability__tag">20x</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -579,7 +449,7 @@ These rules apply to cloud service providers when changing their FedRAMP Certifi
     { data-search-exclude }
 
 
-    - **2026-10-31:** Updated wording and added a note to more explicitly clarify that upgrading is obtaining a new FedRAMP Certification.
+    - **2026-10-31:** Updated wording and added a note to more explicitly clarify that upgrading is obtaining a new FedRAMP Certification. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/46))
     { data-search-exclude }
 
 
@@ -609,7 +479,7 @@ These rules apply to cloud service providers when changing their FedRAMP Certifi
     { data-search-exclude }
 
 
-    - **2026-11-02:** Fixed a typo in the note to clarify that downgrade should not happen WITHOUT providing advance notification.
+    - **2026-11-02:** Fixed a typo in the note to clarify that downgrade should not happen WITHOUT providing advance notification. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/50))
     { data-search-exclude }
 
 
@@ -629,6 +499,8 @@ These rules apply to cloud service providers when changing their FedRAMP Certifi
 
     - _Downgrade paths include moving from D to C, B, or A; C to B or A; or B to A._
     - _[FRC-CCL-DNP (Downgrade Notification Period)](#downgrade-notification-period){ data-preview } applies - please DO NOT downgrade Certification Class without providing advance notification to all necessary parties!_
+    **This rule does not apply for Class A.**
+
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Certification Class](../definitions/#certification-class){ data-preview }
 ### Downgrade Notification Period
@@ -651,6 +523,8 @@ These rules apply to cloud service providers when changing their FedRAMP Certifi
     ---
 
     _**Note:** Downgrading or canceling FedRAMP Certification will have severe negative consequences for the provider and their agency customers and should only be done after careful consideration and planning... but if it must be done, notify all necessary parties as soon as possible._
+
+    **This rule does not apply for Class A.**
 
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }
@@ -683,21 +557,23 @@ These rules apply to providers for FedRAMP 20x Certifications.
 
 
 !!! quote ""
-    === "Class A"
-        Providers seeking 20x Class A Certification [MAY](../definitions/#may){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of Key Security Indicators.
-
     === "Class B"
-        Providers seeking 20x Class B Certification [SHOULD](../definitions/#should){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of Key Security Indicators with at least 1 automated method for each Key Security Indicator.
+        Providers [SHOULD](../definitions/#should){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of Key Security Indicators with at least 1 automated method for each Key Security Indicator.
+
+        **Related SP 800-53 Controls:** [CM-02 (02)](controls/configuration-management.md#cm-02-02){ data-preview }, [SI-06](controls/system-and-information-integrity.md#si-06){ data-preview }
 
     === "Class C"
-        Providers seeking 20x Class C Certification [MUST](../definitions/#must){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of Key Security Indicators with at least 2 automated methods for each Key Security Indicator.
+        Providers [MUST](../definitions/#must){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of Key Security Indicators with at least 2 automated methods for each Key Security Indicator.
+
+        **Related SP 800-53 Controls:** [CM-02 (02)](controls/configuration-management.md#cm-02-02){ data-preview }, [SI-06](controls/system-and-information-integrity.md#si-06){ data-preview }
 
     === "Class D"
-        Providers seeking 20x Class D Certification [MUST](../definitions/#must){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of Key Security Indicators with at least 4 automated methods for each Key Security Indicator.
+        Providers [MUST](../definitions/#must){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of Key Security Indicators with at least 4 automated methods for each Key Security Indicator.
+
+        **Related SP 800-53 Controls:** [CM-02 (02)](controls/configuration-management.md#cm-02-02){ data-preview }, [SI-06](controls/system-and-information-integrity.md#si-06){ data-preview }
 
 
-
-    **Related SP 800-53 Controls:** [CM-02 (02)](controls/configuration-management.md#cm-02-02){ data-preview }, [SI-06](controls/system-and-information-integrity.md#si-06){ data-preview }
+    **This rule does not apply for Class A.**
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }
@@ -719,17 +595,7 @@ These rules apply to providers for FedRAMP 20x Certifications.
 
 
 !!! quote ""
-    === "Class A"
-        Providers seeking 20x Class A Certification [MAY](../definitions/#may){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of the Security Decision Record for FedRAMP rules when applicable.
-
-    === "Class B"
-        Providers seeking 20x Class B Certification [SHOULD](../definitions/#should){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of the Security Decision Record for FedRAMP rules when applicable.
-
-    === "Class C"
-        Providers seeking 20x Class C Certification [SHOULD](../definitions/#should){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of the Security Decision Record for FedRAMP rules when applicable.
-
-    === "Class D"
-        Providers seeking 20x Class D Certification [SHOULD](../definitions/#should){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of the Security Decision Record for FedRAMP rules when applicable.
+    Providers [SHOULD](../definitions/#should){ data-preview } implement automated methods to persistently verify and validate the accuracy and completeness of the Security Decision Record for FedRAMP rules when applicable.
 
 
     ---
@@ -738,6 +604,8 @@ These rules apply to providers for FedRAMP 20x Certifications.
 
 
     **Related SP 800-53 Controls:** [SI-06](controls/system-and-information-integrity.md#si-06){ data-preview }
+
+    **This rule does not apply for Class A.**
 
     ---
     **Terms:** [Persistently](../definitions/#persistently){ data-preview }, [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }
@@ -757,6 +625,8 @@ These rules apply to providers for FedRAMP 20x Certifications.
 !!! quote ""
     Providers [SHOULD](../definitions/#should){ data-preview } apply ALL Key Security Indicators to ALL aspects of their cloud service offering that are within the FedRAMP Minimum Assessment Scope.
 
+
+    **This rule does not apply for Class A.**
 
     ---
     **Terms:** [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }, [Minimum Assessment Scope](../definitions/#minimum-assessment-scope){ data-preview }
@@ -786,7 +656,7 @@ These rules apply to providers for FedRAMP Rev5 Certifications.
 
 !!! quote ""
     === "Class B"
-        Providers seeking FedRAMP Rev5 Class B Certification [MUST](../definitions/#must){ data-preview } include at least the following NIST SP 800-53 Rev. 5 controls in their Security Decision Record:
+        Providers [MUST](../definitions/#must){ data-preview } include at least the following NIST SP 800-53 Rev. 5 controls in their Security Decision Record:
 
         ???+ info "Rev5 Control List"
             - **Access Control (AC)**
@@ -964,7 +834,7 @@ These rules apply to providers for FedRAMP Rev5 Certifications.
                 - `SR-12` ([Component Disposal](controls/supply-chain-risk-management.md#sr-12){ data-preview })
         
     === "Class C"
-        Providers seeking FedRAMP Rev5 Class C Certification [MUST](../definitions/#must){ data-preview } include at least the following NIST SP 800-53 Rev. 5 controls in their Security Decision Record:
+        Providers [MUST](../definitions/#must){ data-preview } include at least the following NIST SP 800-53 Rev. 5 controls in their Security Decision Record:
 
         ???+ info "Rev5 Control List"
             - **Access Control (AC)**
@@ -1309,7 +1179,7 @@ These rules apply to providers for FedRAMP Rev5 Certifications.
                 - `SR-12` ([Component Disposal](controls/supply-chain-risk-management.md#sr-12){ data-preview })
         
     === "Class D"
-        Providers seeking FedRAMP Rev5 Class D Certification [MUST](../definitions/#must){ data-preview } include at least the following NIST SP 800-53 Rev. 5 controls in their Security Decision Record:
+        Providers [MUST](../definitions/#must){ data-preview } include at least the following NIST SP 800-53 Rev. 5 controls in their Security Decision Record:
 
         ???+ info "Rev5 Control List"
             - **Access Control (AC)**

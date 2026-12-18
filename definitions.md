@@ -10,7 +10,7 @@ tags:
   - Definitions
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # FedRAMP Definitions
 
@@ -705,7 +705,7 @@ FedRAMP Definitions establish a shared understanding for terms when the plain-la
 
 
 !!! quote ""
-    An initial report about an incident that is supplied by FedRAMP Certified cloud service providers to FedRAMP and agency customers, following FedRAMP FedRAMP Incident Evaluation and Communication rules.
+    An initial report about an incident that is supplied by FedRAMP Certified cloud service providers to FedRAMP and agency customers, following FedRAMP Incident Evaluation and Communication rules.
 
 
     **Related Terms Group:** [Incident](#related-terms-group-incident)
@@ -883,7 +883,7 @@ FedRAMP Definitions establish a shared understanding for terms when the plain-la
     **Changelog:**
     { data-search-exclude }
 
-    - **2026-10-31:** Added to support the explanation in the rule.
+    - **2026-10-31:** Added to support the explanation in the rule. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/41))
         { data-search-exclude }
 
 

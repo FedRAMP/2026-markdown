@@ -7,7 +7,7 @@ picto:
   source: machine
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # FedRAMP Trigrams
 
@@ -29,7 +29,7 @@ This table allows folks to quickly find the corresponding collection, ruleset, r
 | [CCM](reference/collaborative-continuous-monitoring.md) | Collaborative Continuous Monitoring | Ruleset |
 | [CDS](reference/certification-data-sharing.md) | Certification Data Sharing | Ruleset |
 | [CED](reference/key-security-indicators.md#cybersecurity-education) | Cybersecurity Education | KSI theme |
-| [CLA](reference/fedramp-certification.md#fedramp-class-a-certification-rules) | FedRAMP Class A Certification Rules | Ruleset subset |
+| [CLA](reference/fedramp-certification.md#20x-class-a-specific-provider-responsibilities) | 20x Class A-Specific Provider Responsibilities | Ruleset subset |
 | [CMT](reference/key-security-indicators.md#change-management) | Change Management | KSI theme |
 | [CMU](reference/cryptographic-module-use.md) | Cryptographic Module Use | Ruleset |
 | [CNA](reference/key-security-indicators.md#cloud-native-architecture) | Cloud Native Architecture | KSI theme |
@@ -41,7 +41,7 @@ This table allows folks to quickly find the corresponding collection, ruleset, r
 | [FRC](reference/fedramp-certification.md) | FedRAMP Certification | Ruleset |
 | [FRD](definitions.md) | FedRAMP Definitions | Collection |
 | FRP | FedRAMP Responsibilities | Ruleset subset |
-| [FRR](reference/complete-rulesets/index.md) | FedRAMP Rules | Collection |
+| [FRR](reference/index.md) | FedRAMP Rules | Collection |
 | [IAM](reference/key-security-indicators.md#identity-and-access-management) | Identity and Access Management | KSI theme |
 | IAS | General Independent Assessor Responsibilities | Ruleset subset |
 | [IEC](reference/incident-evaluation-and-communication.md) | Incident Evaluation and Communication | Ruleset |

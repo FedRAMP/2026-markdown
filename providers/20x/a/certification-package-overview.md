@@ -1,0 +1,138 @@
+---
+search:
+  exclude: true
+tags:
+  - 20x
+  - Cloud Service Providers
+  - Rules
+---
+
+<span class="picto">[:lucide-computer:{ .machine }](../../../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
+
+# Certification Package Overview
+
+The Certification Package Overview rules outline the expectations for a simple overview of the cloud service offering that must be included within a FedRAMP Certification Package. This overview replaces the historically required base System Security Plan for FedRAMP Rev5 and is intended to provide a clear, concise, and consistent summary of the offering and the information included in the package to help customers understand the offering at a high level.
+
+**Subsets**
+
+- [General Provider Responsibilities](#general-provider-responsibilities)
+- [20x-Specific Provider Responsibilities](#20x-specific-provider-responsibilities)
+
+!!! info "Effective Date(s) & Overall Applicability for 20x"
+    - **Required** (Consolidated Rules for 2026)
+    - **Optional Adoption Allowed:** 2026-07-04
+    - **Obtaining Initial Certification:** 2026-07-04
+    - **Maintaining Ongoing Certification:** 2027-01-01
+    - **Grace Period Ends:** On the first FedRAMP independent assessment started after 2027-01-01
+
+
+
+---
+
+
+## General Provider Responsibilities {#general-provider-responsibilities}
+
+These rules apply to providers for FedRAMP Certifications of any type.
+
+<div class="subset-applicability" role="group" aria-label="Applicability">
+<span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
+</div>
+
+### Overview of the Cloud Service Offering
+
+??? abstract "CPO-CSO-OVR"
+    **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
+    { data-search-exclude }
+
+
+
+!!! schema "Related JSON Schema: [FedRAMP Certification Package Overview Schema](https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json)"
+
+
+!!! quote ""
+    Providers [MUST](../../../definitions/#must){ data-preview } supply a Certification Package Overview within their FedRAMP Certification Package, in both human-readable and JSON formats, that includes at least all of the information required by the following rules:
+
+    1. Certification Package Overview: [CPO-CSO-MTD (Certification Package Overview Metadata)](#certification-package-overview-metadata){ data-preview }
+    1. Certification Data Sharing: [CDS-CSO-PUB (Public Information)](certification-data-sharing.md#public-information){ data-preview }
+    1. Certification Data Sharing: [CDS-CSO-SVC (Public Service List)](certification-data-sharing.md#public-service-list){ data-preview }
+    1. Certification Data Sharing: [CDS-CSO-IRP (Include Relevant Policies)](certification-data-sharing.md#include-relevant-policies){ data-preview }
+    1. Minimum Assessment Scope: [MAS-CSO-IIR (Identify Information Resources)](minimum-assessment-scope.md#identify-information-resources){ data-preview }
+
+
+    ---
+
+    _**Notes:**_
+
+    - _For FedRAMP Rev5, the Certification Package Overview replaces the historically required System Security Plan (not including appendices)._
+    - _This list of rules may not apply to all FedRAMP Certification Classes or Types - if a rule does not apply then the information is not required._
+    ---
+    **Terms:** [Certification Class](../../../definitions/#certification-class){ data-preview }, [Certification Data](../../../definitions/#certification-data){ data-preview }, [Certification Package](../../../definitions/#certification-package){ data-preview }, [Information Resource](../../../definitions/#information-resource){ data-preview }, [Initial Incident Report (IIR)](../../../definitions/#initial-incident-report-iir){ data-preview }, [Minimum Assessment Scope](../../../definitions/#minimum-assessment-scope){ data-preview }, [Security Category](../../../definitions/#security-category){ data-preview }, [Third-Party Information Resource](../../../definitions/#third-party-information-resource){ data-preview }, [Validation](../../../definitions/#validation){ data-preview }, [Verification](../../../definitions/#verification){ data-preview }
+### Certification Package Overview Metadata
+
+??? abstract "CPO-CSO-MTD"
+    **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
+    { data-search-exclude }
+
+
+
+
+!!! quote ""
+    Providers [MUST](../../../definitions/#must){ data-preview } also include the following basic metadata in their Certification Package Overview:
+
+    1. Name, title, and contact information of official that is responsible and accountable for the FedRAMP Certification Package
+    1. Version
+    1. Date and time of last update
+    1. Source of update
+
+
+    ---
+    **Terms:** [Certification Package](../../../definitions/#certification-package){ data-preview }
+## 20x-Specific Provider Responsibilities {#20x-specific-provider-responsibilities}
+
+These rules apply to providers for FedRAMP 20x Certifications.
+
+<div class="subset-applicability" role="group" aria-label="Applicability">
+<span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
+</div>
+
+### Certification Package Maintenance for 20x
+
+??? abstract "CPO-CSX-CPM"
+    **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
+    { data-search-exclude }
+
+
+
+
+!!! quote ""
+    Providers [SHOULD](../../../definitions/#should){ data-preview } persistently maintain their FedRAMP Certification Package to ensure it is up to date and complete at least once every 3 months.
+
+    **Timeframe:** 3 months
+
+
+    ---
+
+    _**Notes:**_
+
+    - _Providers are expected to maintain their FedRAMP Certification Package using automation as changes occur to ensure they are never out of date._
+    - _This rule does not require or expect persistent human review of all materials in this cadence._
+    ---
+    **Terms:** [Certification Package](../../../definitions/#certification-package){ data-preview }, [Persistently](../../../definitions/#persistently){ data-preview }

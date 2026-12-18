@@ -9,7 +9,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Marketplace Listing
 
@@ -107,7 +107,7 @@ These rules apply to providers seeking a listing in the FedRAMP Marketplace.
     { data-search-exclude }
 
 
-    - **2026-10-31:** Corrected the name of the form.
+    - **2026-10-31:** Corrected the name of the form. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/48))
     { data-search-exclude }
 
 
@@ -178,6 +178,12 @@ These rules apply to independent assessment services seeking a listing in the Fe
     1. Optional: Positive attestations from customers or customer references
 
 
+
+    **Artifacts:**
+
+    - URL to the human-readable data.
+    - URL to the machine-readable data.
+
 ### Listing Requests for Assessors
 
 ??? abstract "MKT-IAS-LRQ"
@@ -232,6 +238,12 @@ These rules apply to consulting and advisory services seeking a listing in the F
     1. Types of consulting or advisory services offered
     1. Optional: Positive attestations from customers or customer references
 
+
+
+    **Artifacts:**
+
+    - URL to the human-readable data.
+    - URL to the machine-readable data.
 
     ---
     **Terms:** [Machine-Readable](../definitions/#machine-readable){ data-preview }
@@ -289,6 +301,7 @@ FedRAMP allows cloud service providers that are actively preparing to obtain a F
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -350,6 +363,10 @@ FedRAMP allows cloud service providers that are actively preparing to obtain a F
     { data-search-exclude }
 
 
+    - **2026-12-01:** Reworded and added a note to clarify that the assessment doesn't have to be scheduled at the time of application. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/64))
+    { data-search-exclude }
+
+
     - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
     { data-search-exclude }
 
@@ -357,7 +374,7 @@ FedRAMP allows cloud service providers that are actively preparing to obtain a F
 
 
 !!! quote ""
-    Providers [MUST](../definitions/#must){ data-preview } demonstrate that an assessment for a FedRAMP Certification Class B, C, or D has been scheduled within 2 years of initial listing in the Initial Implementation Phase.
+    Providers [MUST](../definitions/#must){ data-preview } advance from the Initial Implementation Phase within 2 years of initial listing, either by applying for a FedRAMP Certification or scheduling an Initial FedRAMP Assessment.
 
     **Timeframe:** 2 years
 
@@ -366,4 +383,8 @@ FedRAMP allows cloud service providers that are actively preparing to obtain a F
 
 
     ---
-    **Terms:** [Certification Class](../definitions/#certification-class){ data-preview }
+
+    _**Note:** Implementation for this rule only requires an acknowledgement that the provider is aware of the 2-year limit on Initial Implementation Phase listing._
+
+    ---
+    **Terms:** [Initial FedRAMP Assessment](../definitions/#initial-fedramp-assessment){ data-preview }

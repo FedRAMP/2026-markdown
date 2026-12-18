@@ -7,7 +7,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Collaborative Continuous Monitoring
 
@@ -98,7 +98,7 @@ These rules for Ongoing Certification Reports apply to providers with any type o
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -122,26 +122,100 @@ These rules for Ongoing Certification Reports apply to providers with any type o
 
 
 
-!!! schema "Related JSON Schema: [FedRAMP Ongoing Certification Report (CCM-OCR-AVL)](https://fedramp.gov/schemas/fedramp-ongoing-certification-report-schema-2026-06-24.json)"
-
 
 !!! quote ""
-    Providers [MUST](../definitions/#must){ data-preview } supply an Ongoing Certification Report to all necessary parties every 3 months, covering the entire period since the previous summary, in a consistent format that is human readable; this report [MUST](../definitions/#must){ data-preview } include high-level summaries of at least the following information (if applicable):
+    === "Class A"
+        **Related JSON Schema:** [FedRAMP Ongoing Certification Report (CCM-OCR-AVL)](https://fedramp.gov/schemas/fedramp-ongoing-certification-report-schema-2026-06-24.json)
 
-    **Timeframe:** 3 months
+        Providers [MUST](../definitions/#must){ data-preview } supply an Ongoing Certification Report to all necessary parties every 3 months, covering the entire period since the previous summary, in a consistent format that is human readable; this report [MUST](../definitions/#must){ data-preview } include high-level summaries of at least the following information (if applicable):
 
-    1. Changes to FedRAMP Certification Data
-    1. Planned changes to FedRAMP Certification Data during at least the next 3 months
-    1. Accepted vulnerabilities
-    1. Transformative changes
-    1. Updated recommendations or best practices for security, configuration, usage, or similar aspects of the cloud service offering
-    1. A list of all agencies that are directly using the product
-    1. FedRAMP Reportable Incidents or an attestation that no such incidents occurred
-    1. Lessons learned and changes planned or made as a result of FedRAMP Reportable Incidents (if such occurred)
+        **Timeframe:** 3 months
+
+        1. Changes to FedRAMP Certification Data
+        1. Planned changes to FedRAMP Certification Data during at least the next 3 months
+        1. Updated recommendations or best practices for security, configuration, usage, or similar aspects of the cloud service offering
+        1. A list of all agencies that are directly using the product
+        1. FedRAMP Reportable Incidents or an attestation that no such incidents occurred
+        1. Lessons learned and changes planned or made as a result of FedRAMP Reportable Incidents (if such occurred)
+
+        **Artifacts:**
+
+        - Most recent Ongoing Certification Report. If the report is not available, the provider MUST provide a sample report that includes all required information.
+        - How the report will be delivered
+
+        **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
+
+    === "Class B"
+        **Related JSON Schema:** [FedRAMP Ongoing Certification Report (CCM-OCR-AVL)](https://fedramp.gov/schemas/fedramp-ongoing-certification-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } supply an Ongoing Certification Report to all necessary parties every 3 months, covering the entire period since the previous summary, in a consistent format that is human readable; this report [MUST](../definitions/#must){ data-preview } include high-level summaries of at least the following information (if applicable):
+
+        **Timeframe:** 3 months
+
+        1. Changes to FedRAMP Certification Data
+        1. Planned changes to FedRAMP Certification Data during at least the next 3 months
+        1. Accepted vulnerabilities
+        1. Transformative changes
+        1. Updated recommendations or best practices for security, configuration, usage, or similar aspects of the cloud service offering
+        1. A list of all agencies that are directly using the product
+        1. FedRAMP Reportable Incidents or an attestation that no such incidents occurred
+        1. Lessons learned and changes planned or made as a result of FedRAMP Reportable Incidents (if such occurred)
+
+        **Artifacts:**
+
+        - Most recent Ongoing Certification Report. If the report is not available, the provider MUST provide a sample report that includes all required information.
+        - How the report will be delivered
+
+        **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
+
+    === "Class C"
+        **Related JSON Schema:** [FedRAMP Ongoing Certification Report (CCM-OCR-AVL)](https://fedramp.gov/schemas/fedramp-ongoing-certification-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } supply an Ongoing Certification Report to all necessary parties every 3 months, covering the entire period since the previous summary, in a consistent format that is human readable; this report [MUST](../definitions/#must){ data-preview } include high-level summaries of at least the following information (if applicable):
+
+        **Timeframe:** 3 months
+
+        1. Changes to FedRAMP Certification Data
+        1. Planned changes to FedRAMP Certification Data during at least the next 3 months
+        1. Accepted vulnerabilities
+        1. Transformative changes
+        1. Updated recommendations or best practices for security, configuration, usage, or similar aspects of the cloud service offering
+        1. A list of all agencies that are directly using the product
+        1. FedRAMP Reportable Incidents or an attestation that no such incidents occurred
+        1. Lessons learned and changes planned or made as a result of FedRAMP Reportable Incidents (if such occurred)
+
+        **Artifacts:**
+
+        - Most recent Ongoing Certification Report. If the report is not available, the provider MUST provide a sample report that includes all required information.
+        - How the report will be delivered
+
+        **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
+
+    === "Class D"
+        **Related JSON Schema:** [FedRAMP Ongoing Certification Report (CCM-OCR-AVL)](https://fedramp.gov/schemas/fedramp-ongoing-certification-report-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } supply an Ongoing Certification Report to all necessary parties every 3 months, covering the entire period since the previous summary, in a consistent format that is human readable; this report [MUST](../definitions/#must){ data-preview } include high-level summaries of at least the following information (if applicable):
+
+        **Timeframe:** 3 months
+
+        1. Changes to FedRAMP Certification Data
+        1. Planned changes to FedRAMP Certification Data during at least the next 3 months
+        1. Accepted vulnerabilities
+        1. Transformative changes
+        1. Updated recommendations or best practices for security, configuration, usage, or similar aspects of the cloud service offering
+        1. A list of all agencies that are directly using the product
+        1. FedRAMP Reportable Incidents or an attestation that no such incidents occurred
+        1. Lessons learned and changes planned or made as a result of FedRAMP Reportable Incidents (if such occurred)
+
+        **Artifacts:**
+
+        - Most recent Ongoing Certification Report. If the report is not available, the provider MUST provide a sample report that includes all required information.
+        - How the report will be delivered
+
+        **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
 
 
-
-    **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
+    **This rule also applies for Class A.**
 
     ---
     **Terms:** [Accepted Vulnerability](../definitions/#accepted-vulnerability){ data-preview }, [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Certification Data](../definitions/#certification-data){ data-preview }, [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }, [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [FedRAMP Reportable Incident](../definitions/#fedramp-reportable-incident){ data-preview }, [Incident](../definitions/#incident){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }, [Transformative Change](../definitions/#transformative-change){ data-preview }, [Vulnerability](../definitions/#vulnerability){ data-preview }
@@ -161,6 +235,8 @@ These rules for Ongoing Certification Reports apply to providers with any type o
 !!! quote ""
     Providers [MUST](../definitions/#must){ data-preview } supply the target date for their next Ongoing Certification Report with other public FedRAMP Certification Data.
 
+
+    **This rule also applies for Class A.**
 
     ---
     **Terms:** [Certification Data](../definitions/#certification-data){ data-preview }, [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }
@@ -185,6 +261,11 @@ These rules for Ongoing Certification Reports apply to providers with any type o
 
     _**Note:** This could be email by default but providers are encouraged to consider something more interactive as appropriate._
 
+
+    **Artifacts:**
+
+    - How to access the feedback mechanism.
+
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }
 ### Anonymized Feedback Summary
@@ -208,6 +289,11 @@ These rules for Ongoing Certification Reports apply to providers with any type o
 
     _**Note:** This is intended to encourage sharing of information and decrease the burden on the cloud service provider - providing this summary will reduce duplicate questions from agencies and ensure FedRAMP has access to this information. It is generally in the provider's interest to update this addendum frequently throughout the quarter._
 
+
+    **Artifacts:**
+
+    - How the summary will be delivered
+
     ---
     **Terms:** [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }
 ### Limit Sensitive Information
@@ -226,6 +312,8 @@ These rules for Ongoing Certification Reports apply to providers with any type o
 !!! quote ""
     Providers [MUST NOT](../definitions/#must-not){ data-preview } irresponsibly disclose sensitive information in an Ongoing Certification Report that would likely have an adverse effect on the cloud service offering.
 
+
+    **This rule also applies for Class A.**
 
     ---
     **Terms:** [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }, [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [Likely](../definitions/#likely){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }
@@ -269,6 +357,8 @@ These rules for Ongoing Certification Reports apply to providers with any type o
     Providers [MAY](../definitions/#may){ data-preview } responsibly supply some or all of the information an Ongoing Certification Report to the public or other parties if the provider determines doing so will NOT likely have an adverse effect on the cloud service offering.
 
 
+    **This rule also applies for Class A.**
+
     ---
     **Terms:** [Cloud Service Offering](../definitions/#cloud-service-offering){ data-preview }, [FedRAMP Certification Report](../definitions/#fedramp-certification-report){ data-preview }, [Likely](../definitions/#likely){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Ongoing Certification Report (OCR)](../definitions/#ongoing-certification-report-ocr){ data-preview }, [Responsibly](../definitions/#responsibly){ data-preview }
 ## Quarterly Reviews {#quarterly-reviews}
@@ -300,29 +390,39 @@ These rules for Quarterly Reviews apply to providers with any type of FedRAMP Ce
 
 
 !!! quote ""
-    === "Class A"
-        Providers with Class A Certifications [MAY](../definitions/#may){ data-preview } host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
-
-        **Timeframe:** 3 months
-
     === "Class B"
-        Providers with Class B Certifications [SHOULD](../definitions/#should){ data-preview } host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
+        Providers [SHOULD](../definitions/#should){ data-preview } host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
 
         **Timeframe:** 3 months
+
+        **Artifacts:**
+
+        - selected ordinal recurrence for the Ongoing Certification Report cycle if applicable OR explanation for why Ongoing Certification Reports are not being delivered.
+
+        **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
 
     === "Class C"
-        Providers with Class C Certifications [MUST](../definitions/#must){ data-preview } host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
+        Providers [MUST](../definitions/#must){ data-preview } host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
 
         **Timeframe:** 3 months
+
+        **Artifacts:**
+
+        - selected ordinal recurrence for the Ongoing Certification Report cycle.
+
+        **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
 
     === "Class D"
-        Providers with Class D Certifications [MUST](../definitions/#must){ data-preview } host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
+        Providers [MUST](../definitions/#must){ data-preview } host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recent Ongoing Certification Reports that the provider determines are of the most relevance to agencies.
 
         **Timeframe:** 3 months
 
+        **Artifacts:**
 
+        - selected ordinal recurrence for the Ongoing Certification Report cycle.
 
-    **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
+        **Related SP 800-53 Controls:** [CA-07](controls/assessment-authorization-and-monitoring.md#ca-07){ data-preview }
+
 
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Ongoing Certification](../definitions/#ongoing-certification){ data-preview }, [Quarterly Review](../definitions/#quarterly-review){ data-preview }
@@ -342,6 +442,11 @@ These rules for Quarterly Reviews apply to providers with any type of FedRAMP Ce
 !!! quote ""
     Providers [MUST](../definitions/#must){ data-preview } supply either a registration link or a downloadable calendar file with meeting information for Quarterly Reviews to all necessary parties.
 
+
+
+    **Artifacts:**
+
+    - URL to the registration page or calendar file.
 
     ---
     **Terms:** [All Necessary Parties](../definitions/#all-necessary-parties){ data-preview }, [Quarterly Review](../definitions/#quarterly-review){ data-preview }
@@ -398,6 +503,8 @@ These rules for Quarterly Reviews apply to providers with any type of FedRAMP Ce
 
 !!! quote ""
     Providers [SHOULD](../definitions/#should){ data-preview } regularly schedule Quarterly Reviews to occur at least 3 business days after releasing an Ongoing Certification Report AND within 10 business days of such release.
+
+    **Timeframe:** 3 business days to 10 business days
 
 
     ---

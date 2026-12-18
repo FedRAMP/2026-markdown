@@ -7,7 +7,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Addressing FedRAMP Communication
 
@@ -36,7 +36,7 @@ These rules apply to FedRAMP when communicating with cloud service providers.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">FedRAMP</span></span></span>
 </div>
 
@@ -220,7 +220,7 @@ These rules apply to providers with any type of FedRAMP Certification.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -255,6 +255,11 @@ These rules apply to providers with any type of FedRAMP Certification.
     - _Unless otherwise notified, FedRAMP will use the listed Security Email on the Marketplace for these notifications._
     - _If a provider establishes a new inbox in reaction to this guidance that is different from the Security Email then they must follow the [AFC-CSO-NOC (Notification of Changes)](#notification-of-changes){ data-preview } rules to notify FedRAMP._
 
+    **Artifacts:**
+
+    - Email address to receive messages from FedRAMP
+
+
     **Related SP 800-53 Controls:** [SI-05](controls/system-and-information-integrity.md#si-05){ data-preview }
 
     ---
@@ -266,17 +271,29 @@ These rules apply to providers with any type of FedRAMP Certification.
     { data-search-exclude }
 
 
+    - **2026-12-03:** Added notification method to clarify that providers who use their public security email do not need to notify FedRAMP separately from updating CDS-CSO-PUB Public Information. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/63))
+    { data-search-exclude }
+
+
     - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
     { data-search-exclude }
 
 
 !!! warning "This FRR includes a notification requirement!"
-    - Notify FedRAMP via form: [\[CSP\] Notification of Changes](https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=51829466938011).
+    - Notify FedRAMP via an update: CDS-CSO-PUB (Public Information).
+        - **Note:** FedRAMP will automatically update the FedRAMP Security Inbox using the information in CDS-CSO-PUB (Public Information) without any additional action needed by the provider.
+    - Notify FedRAMP via form: [\[CSPs\] Security Inbox Email Change - Significant Change Notification](https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=51829466938011).
+        - **Note:** This only applies if the FedRAMP Security Inbox is not publicly listed in CDS-CSO-PUB (Public Information)! Otherwise updating CDS-CSO-PUB (Public Information) is sufficient.
 
 
 !!! quote ""
     Providers [MUST](../definitions/#must){ data-preview } immediately notify FedRAMP of any changes to the email address for their FedRAMP Security Inbox.
 
+
+
+    **Artifacts:**
+
+    - Process, manual or automated, to notify FedRAMP of changes in the FedRAMP Security Inbox
 
     ---
     **Terms:** [FedRAMP Security Inbox](../definitions/#fedramp-security-inbox){ data-preview }
@@ -284,6 +301,10 @@ These rules apply to providers with any type of FedRAMP Certification.
 
 ??? abstract "AFC-CSO-TFG"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Removed unnecessary artifact specification. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/61))
     { data-search-exclude }
 
 
@@ -347,6 +368,10 @@ These rules apply to providers with any type of FedRAMP Certification.
 
 ??? abstract "AFC-CSO-EMR"
     **Changelog:**
+    { data-search-exclude }
+
+
+    - **2026-12-01:** Removed unnecessary artifact specification. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/61))
     { data-search-exclude }
 
 

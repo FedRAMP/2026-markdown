@@ -6,7 +6,7 @@ tags:
   - Rules
 ---
 
-<span class="picto">:lucide-computer:{ .machine title="This content is machine-generated from FedRAMP Machine-Readable Rules." }</span>
+<span class="picto">[:lucide-computer:{ .machine }](../sources/index.md#agents){ .machine-source aria-label="Generated from the FedRAMP machine-readable rules. Open the source data and instructions for agents." }</span>
 
 # Security Decision Record
 
@@ -44,7 +44,7 @@ These rules apply to providers for FedRAMP Certifications of any type.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span><span class="subset-applicability__tag">Rev5</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span><span class="subset-applicability__tag">Agency</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -55,28 +55,74 @@ These rules apply to providers for FedRAMP Certifications of any type.
     { data-search-exclude }
 
 
+    - **2026-12-01:** No material change, clarified that an explanation of the rule being implemented (instead of being followed) is necessary to align with standard wording and added a Class A variant. (more details in [this GitHub issue](https://github.com/FedRAMP/rules/issues/60))
+    { data-search-exclude }
+
+
     - **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.
     { data-search-exclude }
 
 
 
-!!! schema "Related JSON Schema: [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)"
-
 
 !!! quote ""
-    Providers [MUST](../definitions/#must){ data-preview } supply a Security Decision Record, in both human-readable and JSON formats, that includes at least all of the following information for each applicable FedRAMP rule:
+    === "Class A"
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
 
-    1. Explanation of how the rule is followed, or an explanation of the reason and resulting risk to customers for not following the rule.
-    1. Verification that the implementation is appropriate for the rule, or that the reason for not implementing is accepted by a senior official.
-    1. Validation that the implementation is in place and working as intended, or that the reason for not implementing is accepted by a senior official.
-    1. Independent verification.
-    1. Independent validation.
-    1. Any responses or clarifications to the comments in the independent verification or validation.
-    1. Rule-specific artifacts (if applicable).
+        Providers [MUST](../definitions/#must){ data-preview } supply a Security Decision Record, in both human-readable and JSON formats, that includes at least all of the following information for each applicable FedRAMP rule:
+
+        1. Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementations must include both.
+        1. Any time a supporting document is referenced, they must be linked with a fully resolvable URI that takes the reader directly to supporting documentation in external security framework materials or supporting policies (if applicable).
+
+        ---
+
+        _**Notes:**_
+
+        - _Most rules are likely to be unique federal requirements and may not have direct equivalents in external security frameworks, but providers should still attempt to map external frameworks where it might be helpful (such as incident response activities which will be different from federal-specific requirements but still show alignment)._
+        - _In general, providers should include a sufficiently detailed summary that reviewers will not need to dig into the related security framework materials to understand the related decisions - just saying "see SOC 2 report" is not particularly helpful._
+        - _Some rules are really straightforward though, and it's perfectly reasonable to provide a single sentence explaining a simple implementation or decision for a very simple rule._
+    === "Class B"
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } supply a Security Decision Record, in both human-readable and JSON formats, that includes at least all of the following information for each applicable FedRAMP rule:
+
+        1. Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementations must include both.
+        1. Verification that the implementation is appropriate for the rule, or that the reason for not implementing is accepted by a senior official.
+        1. Validation that the implementation is in place and working as intended, or that the reason for not implementing is accepted by a senior official.
+        1. Independent verification.
+        1. Independent validation.
+        1. Any responses or clarifications to the comments in the independent verification or validation.
+        1. Rule-specific artifacts (if applicable).
+
+    === "Class C"
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } supply a Security Decision Record, in both human-readable and JSON formats, that includes at least all of the following information for each applicable FedRAMP rule:
+
+        1. Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementations must include both.
+        1. Verification that the implementation is appropriate for the rule, or that the reason for not implementing is accepted by a senior official.
+        1. Validation that the implementation is in place and working as intended, or that the reason for not implementing is accepted by a senior official.
+        1. Independent verification.
+        1. Independent validation.
+        1. Any responses or clarifications to the comments in the independent verification or validation.
+        1. Rule-specific artifacts (if applicable).
+
+    === "Class D"
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } supply a Security Decision Record, in both human-readable and JSON formats, that includes at least all of the following information for each applicable FedRAMP rule:
+
+        1. Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementations must include both.
+        1. Verification that the implementation is appropriate for the rule, or that the reason for not implementing is accepted by a senior official.
+        1. Validation that the implementation is in place and working as intended, or that the reason for not implementing is accepted by a senior official.
+        1. Independent verification.
+        1. Independent validation.
+        1. Any responses or clarifications to the comments in the independent verification or validation.
+        1. Rule-specific artifacts (if applicable).
 
 
     ---
-    **Terms:** [Artifacts](../definitions/#artifacts){ data-preview }, [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }, [Validation](../definitions/#validation){ data-preview }, [Verification](../definitions/#verification){ data-preview }
+    **Terms:** [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }
 ### Security Decision Record Metadata
 
 ??? abstract "SDR-CSO-MTD"
@@ -107,7 +153,7 @@ These rules apply to providers for FedRAMP 20x Certifications.
 <div class="subset-applicability" role="group" aria-label="Applicability">
 <span class="subset-applicability__group subset-applicability__group--types"><span class="subset-applicability__label">Type:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">20x</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--paths"><span class="subset-applicability__label">Path:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Program</span></span></span><br>
-<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
+<span class="subset-applicability__group subset-applicability__group--classes"><span class="subset-applicability__label">Class:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Class A</span><span class="subset-applicability__tag">Class B</span><span class="subset-applicability__tag">Class C</span><span class="subset-applicability__tag">Class D</span></span></span><br>
 <span class="subset-applicability__group subset-applicability__group--affects"><span class="subset-applicability__label">Audience:</span> <span class="subset-applicability__values"><span class="subset-applicability__tag">Providers</span></span></span>
 </div>
 
@@ -154,33 +200,51 @@ These rules apply to providers for FedRAMP 20x Certifications.
 
 
 
-!!! schema "Related JSON Schema: [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)"
-
 
 !!! quote ""
     === "Class A"
-        Providers with 20x Class A Certifications [MAY](../definitions/#may){ data-preview } also include historical metrics in their Security Decision Record.
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
+
+        Providers [MAY](../definitions/#may){ data-preview } also include historical metrics in their Security Decision Record.
+
+        ---
+
+        _**Note:** For initial FedRAMP Certification, providers will need to have mechanisms in place and agree to meet this requirement in the event the cloud service has not been operating with related metrics available for the required period prior to applying for initial certification._
 
     === "Class B"
-        Providers with 20x Class B Certifications [SHOULD](../definitions/#should){ data-preview } also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
+
+        Providers [SHOULD](../definitions/#should){ data-preview } also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
 
         1. Summary of each metric over the past 30 days
         1. Summary of metric up to the past year (where available)
 
+        ---
+
+        _**Note:** For initial FedRAMP Certification, providers will need to have mechanisms in place and agree to meet this requirement in the event the cloud service has not been operating with related metrics available for the required period prior to applying for initial certification._
+
     === "Class C"
-        Providers with 20x Class C Certifications [MUST](../definitions/#must){ data-preview } also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
+
+        Providers [MUST](../definitions/#must){ data-preview } also include historical metrics in their Security Decision Record, supplying at least the following information for each applicable Key Security Indicator:
 
         1. Summary of each metric over the past 30 days
         1. Summary of metric up to the past year (where available)
         1. All daily metric data (including status of persistent validation) up to the past year (where available)
 
+        ---
+
+        _**Note:** For initial FedRAMP Certification, providers will need to have mechanisms in place and agree to meet this requirement in the event the cloud service has not been operating with related metrics available for the required period prior to applying for initial certification._
+
     === "Class D"
-        Providers with 20x Class D Certifications [MUST](../definitions/#must){ data-preview } significantly supersede the minimum requirements for lower Classes, with specifics to be set during the 20x Phase 4 Pilot.
+        **Related JSON Schema:** [FedRAMP Security Decision Record Schema](https://fedramp.gov/schemas/fedramp-security-decision-record-schema-2026-06-24.json)
 
+        Providers [MUST](../definitions/#must){ data-preview } significantly supersede the minimum requirements for lower Classes, with specifics to be set during the 20x Phase 4 Pilot.
 
-    ---
+        ---
 
-    _**Note:** For initial FedRAMP Certification, providers will need to have mechanisms in place and agree to meet this requirement in the event the cloud service has not been operating with related metrics available for the required period prior to applying for initial certification._
+        _**Note:** For initial FedRAMP Certification, providers will need to have mechanisms in place and agree to meet this requirement in the event the cloud service has not been operating with related metrics available for the required period prior to applying for initial certification._
+
 
     ---
     **Terms:** [Initial Certification](../definitions/#initial-certification){ data-preview }, [Security Decision Record (SDR)](../definitions/#security-decision-record-sdr){ data-preview }
